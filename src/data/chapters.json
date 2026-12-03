@@ -1,0 +1,695 @@
+[
+  {
+    "id": "pc-some-basic-concepts",
+    "slug": "some-basic-concepts",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Some Basic Concepts of Chemistry",
+    "order": 1,
+    "classQuestionCount": 236,
+    "dppCount": 16,
+    "dppQuestionCount": 378,
+    "dpps": [
+      {
+        "id": "pc-some-basic-concepts__dpp-01",
+        "title": "DPP 01",
+        "order": 1,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_01_f5be8f14.pdf",
+        "questionCount": 23,
+        "verifiedCount": 23
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-02-lec-4",
+        "title": "DPP 02 (Lec 4)",
+        "order": 2,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_02__of_lec_04__735d4e63.pdf",
+        "questionCount": 20,
+        "verifiedCount": 20
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-03",
+        "title": "DPP 03",
+        "order": 3,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_03_e3d737de.pdf",
+        "questionCount": 15,
+        "verifiedCount": 15
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-04",
+        "title": "DPP 04",
+        "order": 4,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_04_b1a65c8e.pdf",
+        "questionCount": 21,
+        "verifiedCount": 21
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-05",
+        "title": "DPP 05",
+        "order": 5,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_05__d25904de.pdf",
+        "questionCount": 26,
+        "verifiedCount": 26
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-06",
+        "title": "DPP 06",
+        "order": 6,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_06_4646bb4a.pdf",
+        "questionCount": 26,
+        "verifiedCount": 26
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-07",
+        "title": "DPP 07",
+        "order": 7,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_07_8f713bc8.pdf",
+        "questionCount": 17,
+        "verifiedCount": 17
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-08",
+        "title": "DPP 08",
+        "order": 8,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_08_f7252716.pdf",
+        "questionCount": 17,
+        "verifiedCount": 17
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-09",
+        "title": "DPP 09",
+        "order": 9,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_09_11248b93.pdf",
+        "questionCount": 26,
+        "verifiedCount": 26
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-10",
+        "title": "DPP 10",
+        "order": 10,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_10_9b361547.pdf",
+        "questionCount": 25,
+        "verifiedCount": 25
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-11",
+        "title": "DPP 11",
+        "order": 11,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_11_9919f706.pdf",
+        "questionCount": 20,
+        "verifiedCount": 20
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-12-lec-14",
+        "title": "DPP 12 (Lec 14)",
+        "order": 12,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_12__of_lec_14__9a7116d3.pdf",
+        "questionCount": 27,
+        "verifiedCount": 27
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-13-lec-15",
+        "title": "DPP 13 (Lec 15)",
+        "order": 13,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_13__of_lec_15__db5d6923.pdf",
+        "questionCount": 26,
+        "verifiedCount": 26
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-14",
+        "title": "DPP 14",
+        "order": 14,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_14_54433131.pdf",
+        "questionCount": 30,
+        "verifiedCount": 30
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-15",
+        "title": "DPP 15",
+        "order": 15,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_15_a6a258ec.pdf",
+        "questionCount": 24,
+        "verifiedCount": 24
+      },
+      {
+        "id": "pc-some-basic-concepts__dpp-16",
+        "title": "DPP 16",
+        "order": 16,
+        "sourcePdfName": "Some_Basic_Concept_of_Chemistry__DPP_16_a41fdc7b.pdf",
+        "questionCount": 35,
+        "verifiedCount": 35
+      }
+    ]
+  },
+  {
+    "id": "pc-structure-of-atom",
+    "slug": "structure-of-atom",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Structure of Atom",
+    "order": 2,
+    "classQuestionCount": 132,
+    "dppCount": 5,
+    "dppQuestionCount": 192,
+    "dpps": [
+      {
+        "id": "pc-structure-of-atom__dpp-of-lec-01",
+        "title": "DPP of Lec 01",
+        "order": 1,
+        "sourcePdfName": "Structure_of_Atom___DPP_of_Lec_1_133d5bf0.pdf",
+        "questionCount": 32,
+        "verifiedCount": 32
+      },
+      {
+        "id": "pc-structure-of-atom__dpp-of-lec-02",
+        "title": "DPP of Lec 02",
+        "order": 2,
+        "sourcePdfName": "Structure_of_Atom___DPP_of_Lec_2_6d36c9a2.pdf",
+        "questionCount": 28,
+        "verifiedCount": 28
+      },
+      {
+        "id": "pc-structure-of-atom__dpp-of-lec-03",
+        "title": "DPP of Lec 03",
+        "order": 3,
+        "sourcePdfName": "Structure_of_Atom___DPP_of_Lec_3_8ee39865.pdf",
+        "questionCount": 30,
+        "verifiedCount": 30
+      },
+      {
+        "id": "pc-structure-of-atom__dpp-of-lec-04",
+        "title": "DPP of Lec 04",
+        "order": 4,
+        "sourcePdfName": "Structure_of_Atom___DPP_of_Lec_4_bcfd4f89.pdf",
+        "questionCount": 35,
+        "verifiedCount": 35
+      },
+      {
+        "id": "pc-structure-of-atom__dpp-of-lec-05",
+        "title": "DPP of Lec 05",
+        "order": 5,
+        "sourcePdfName": "Structure_of_Atom___DPP_of_Lec_5_d50ebe13.pdf",
+        "questionCount": 67,
+        "verifiedCount": 67
+      }
+    ]
+  },
+  {
+    "id": "pc-thermodynamics",
+    "slug": "thermodynamics",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Thermodynamics & Thermochemistry",
+    "order": 3,
+    "classQuestionCount": 178,
+    "dppCount": 11,
+    "dppQuestionCount": 320,
+    "dpps": [
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-02",
+        "title": "DPP of Lec 02",
+        "order": 2,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_2_215054f6.pdf",
+        "questionCount": 24,
+        "verifiedCount": 24
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-03",
+        "title": "DPP of Lec 03",
+        "order": 3,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_3_9c6a4e7e.pdf",
+        "questionCount": 20,
+        "verifiedCount": 20
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-04",
+        "title": "DPP of Lec 04",
+        "order": 4,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_4_291f7e87.pdf",
+        "questionCount": 12,
+        "verifiedCount": 12
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-05",
+        "title": "DPP of Lec 05",
+        "order": 5,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_5_676f5d8b.pdf",
+        "questionCount": 36,
+        "verifiedCount": 36
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-07",
+        "title": "DPP of Lec 07",
+        "order": 7,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_7_1af59b22.pdf",
+        "questionCount": 38,
+        "verifiedCount": 38
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-08",
+        "title": "DPP of Lec 08",
+        "order": 8,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_8_38057f00.pdf",
+        "questionCount": 33,
+        "verifiedCount": 33
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-09",
+        "title": "DPP of Lec 09",
+        "order": 9,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_9_6b32f5a8.pdf",
+        "questionCount": 25,
+        "verifiedCount": 25
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-10",
+        "title": "DPP of Lec 10",
+        "order": 10,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_10_6bf88e69.pdf",
+        "questionCount": 36,
+        "verifiedCount": 36
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-12",
+        "title": "DPP of Lec 12",
+        "order": 12,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_12_89f65aff.pdf",
+        "questionCount": 41,
+        "verifiedCount": 41
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-13",
+        "title": "DPP of Lec 13",
+        "order": 13,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_13_a74f98b5.pdf",
+        "questionCount": 31,
+        "verifiedCount": 31
+      },
+      {
+        "id": "pc-thermodynamics__dpp-of-lec-14",
+        "title": "DPP of Lec 14",
+        "order": 14,
+        "sourcePdfName": "Thermodynamics_and_Thermochemistry___DPP_of_Lec_14_55387d28.pdf",
+        "questionCount": 24,
+        "verifiedCount": 24
+      }
+    ]
+  },
+  {
+    "id": "pc-chemical-equilibrium",
+    "slug": "chemical-equilibrium",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Chemical Equilibrium",
+    "order": 4,
+    "classQuestionCount": 101,
+    "dppCount": 4,
+    "dppQuestionCount": 135,
+    "dpps": [
+      {
+        "id": "pc-chemical-equilibrium__dpp-of-lec-02",
+        "title": "DPP of Lec 02",
+        "order": 2,
+        "sourcePdfName": "Chemical_Equilibrium___DPP_of_Lec_2_0456eae2.pdf",
+        "questionCount": 26,
+        "verifiedCount": 26
+      },
+      {
+        "id": "pc-chemical-equilibrium__dpp-of-lec-03",
+        "title": "DPP of Lec 03",
+        "order": 3,
+        "sourcePdfName": "Chemical_Equilibrium___DPP_of_Lec_3_efe81566.pdf",
+        "questionCount": 34,
+        "verifiedCount": 34
+      },
+      {
+        "id": "pc-chemical-equilibrium__dpp-of-lec-05",
+        "title": "DPP of Lec 05",
+        "order": 5,
+        "sourcePdfName": "Chemical_Equilibrium___DPP_of_Lec_5_310e8f5f.pdf",
+        "questionCount": 41,
+        "verifiedCount": 41
+      },
+      {
+        "id": "pc-chemical-equilibrium__dpp-of-lec-06",
+        "title": "DPP of Lec 06",
+        "order": 6,
+        "sourcePdfName": "Chemical_Equilibrium___DPP_of_Lec_6_512a0561.pdf",
+        "questionCount": 34,
+        "verifiedCount": 34
+      }
+    ]
+  },
+  {
+    "id": "pc-ionic-equilibrium",
+    "slug": "ionic-equilibrium",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Ionic Equilibrium",
+    "order": 5,
+    "classQuestionCount": 121,
+    "dppCount": 8,
+    "dppQuestionCount": 249,
+    "dpps": [
+      {
+        "id": "pc-ionic-equilibrium__dpp-of-lec-01",
+        "title": "DPP of Lec 01",
+        "order": 1,
+        "sourcePdfName": "Ionic_Equilibrium___DPP_of_Lec_1_71c2ea5d.pdf",
+        "questionCount": 35,
+        "verifiedCount": 35
+      },
+      {
+        "id": "pc-ionic-equilibrium__dpp-of-lec-02",
+        "title": "DPP of Lec 02",
+        "order": 2,
+        "sourcePdfName": "Ionic_Equilibrium___DPP_of_Lec_2_02655360.pdf",
+        "questionCount": 21,
+        "verifiedCount": 21
+      },
+      {
+        "id": "pc-ionic-equilibrium__dpp-of-lec-03",
+        "title": "DPP of Lec 03",
+        "order": 3,
+        "sourcePdfName": "Ionic_Equilibrium___DPP_of_Lec_3_3015cf53.pdf",
+        "questionCount": 27,
+        "verifiedCount": 27
+      },
+      {
+        "id": "pc-ionic-equilibrium__dpp-of-lec-04",
+        "title": "DPP of Lec 04",
+        "order": 4,
+        "sourcePdfName": "Ionic_Equilibrium___DPP_of_Lec_4_be83aed9.pdf",
+        "questionCount": 39,
+        "verifiedCount": 39
+      },
+      {
+        "id": "pc-ionic-equilibrium__dpp-of-lec-06",
+        "title": "DPP of Lec 06",
+        "order": 6,
+        "sourcePdfName": "Ionic_Equilibrium___DPP_of_Lec_6_acb1c007.pdf",
+        "questionCount": 34,
+        "verifiedCount": 34
+      },
+      {
+        "id": "pc-ionic-equilibrium__dpp-of-lec-07",
+        "title": "DPP of Lec 07",
+        "order": 7,
+        "sourcePdfName": "Ionic_Equilibrium___DPP_of_Lec_7_31663750.pdf",
+        "questionCount": 40,
+        "verifiedCount": 40
+      },
+      {
+        "id": "pc-ionic-equilibrium__dpp-of-lec-08",
+        "title": "DPP of Lec 08",
+        "order": 8,
+        "sourcePdfName": "Ionic_Equilibrium___DPP_of_Lec_8_11a5cff6.pdf",
+        "questionCount": 21,
+        "verifiedCount": 21
+      },
+      {
+        "id": "pc-ionic-equilibrium__dpp-of-lec-09",
+        "title": "DPP of Lec 09",
+        "order": 9,
+        "sourcePdfName": "Ionic_Equilibrium___DPP_of_Lec_9_304ba1bf.pdf",
+        "questionCount": 32,
+        "verifiedCount": 32
+      }
+    ]
+  },
+  {
+    "id": "pc-redox-reaction",
+    "slug": "redox-reaction",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Redox Reactions",
+    "order": 6,
+    "classQuestionCount": 76,
+    "dppCount": 5,
+    "dppQuestionCount": 127,
+    "dpps": [
+      {
+        "id": "pc-redox-reaction__dpp-01",
+        "title": "DPP 01",
+        "order": 1,
+        "sourcePdfName": "Redox_Reaction__DPP_01_cc49002c.pdf",
+        "questionCount": 33,
+        "verifiedCount": 33
+      },
+      {
+        "id": "pc-redox-reaction__dpp-02",
+        "title": "DPP 02",
+        "order": 2,
+        "sourcePdfName": "Redox_Reaction__DPP_02_189d8d7a.pdf",
+        "questionCount": 27,
+        "verifiedCount": 27
+      },
+      {
+        "id": "pc-redox-reaction__dpp-03-lec-4",
+        "title": "DPP 03 (Lec 4)",
+        "order": 3,
+        "sourcePdfName": "Redox_Reaction___DPP_03__of_lec_04__0cd60e67.pdf",
+        "questionCount": 22,
+        "verifiedCount": 22
+      },
+      {
+        "id": "pc-redox-reaction__dpp-04-lec-5",
+        "title": "DPP 04 (Lec 5)",
+        "order": 4,
+        "sourcePdfName": "Redox_Reaction___DPP_04__of_lec_05__3377c5e2.pdf",
+        "questionCount": 29,
+        "verifiedCount": 29
+      },
+      {
+        "id": "pc-redox-reaction__dpp-05-lec-6",
+        "title": "DPP 05 (Lec 6)",
+        "order": 5,
+        "sourcePdfName": "Redox_Reaction___DPP_05__of_lec_06__e3db6575.pdf",
+        "questionCount": 16,
+        "verifiedCount": 16
+      }
+    ]
+  },
+  {
+    "id": "pc-solutions",
+    "slug": "solutions",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Solutions",
+    "order": 7,
+    "classQuestionCount": 191,
+    "dppCount": 10,
+    "dppQuestionCount": 284,
+    "dpps": [
+      {
+        "id": "pc-solutions__dpp-of-lec-01",
+        "title": "DPP of Lec 01",
+        "order": 1,
+        "sourcePdfName": "Solutions___DPP_of_Lec_01_6a426e87.pdf",
+        "questionCount": 42,
+        "verifiedCount": 42
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-02",
+        "title": "DPP of Lec 02",
+        "order": 2,
+        "sourcePdfName": "Solutions___DPP_of_Lec_02_c96cd780.pdf",
+        "questionCount": 33,
+        "verifiedCount": 33
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-03",
+        "title": "DPP of Lec 03",
+        "order": 3,
+        "sourcePdfName": "Solutions___DPP_of_Lec_03_6f39ba04.pdf",
+        "questionCount": 38,
+        "verifiedCount": 38
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-04",
+        "title": "DPP of Lec 04",
+        "order": 4,
+        "sourcePdfName": "Solutions___DPP_of_Lec_04_5eb37265.pdf",
+        "questionCount": 20,
+        "verifiedCount": 20
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-05",
+        "title": "DPP of Lec 05",
+        "order": 5,
+        "sourcePdfName": "Solutions___DPP_of_Lec_5_facf4b42.pdf",
+        "questionCount": 21,
+        "verifiedCount": 21
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-06",
+        "title": "DPP of Lec 06",
+        "order": 6,
+        "sourcePdfName": "Solutions___DPP_of_Lec_6_da912815.pdf",
+        "questionCount": 38,
+        "verifiedCount": 38
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-07",
+        "title": "DPP of Lec 07",
+        "order": 7,
+        "sourcePdfName": "Solutions___DPP_of_Lec_7_17a7add9.pdf",
+        "questionCount": 17,
+        "verifiedCount": 17
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-08",
+        "title": "DPP of Lec 08",
+        "order": 8,
+        "sourcePdfName": "Solutions___DPP_of_Lec_8_a90c5977.pdf",
+        "questionCount": 28,
+        "verifiedCount": 28
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-09",
+        "title": "DPP of Lec 09",
+        "order": 9,
+        "sourcePdfName": "Solutions___DPP_of_Lec_9_ec68ad54.pdf",
+        "questionCount": 24,
+        "verifiedCount": 24
+      },
+      {
+        "id": "pc-solutions__dpp-of-lec-10",
+        "title": "DPP of Lec 10",
+        "order": 10,
+        "sourcePdfName": "Solutions___DPP_of_Lec_10_f7d74302.pdf",
+        "questionCount": 23,
+        "verifiedCount": 23
+      }
+    ]
+  },
+  {
+    "id": "pc-electrochemistry",
+    "slug": "electrochemistry",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Electrochemistry",
+    "order": 8,
+    "classQuestionCount": 108,
+    "dppCount": 9,
+    "dppQuestionCount": 258,
+    "dpps": [
+      {
+        "id": "pc-electrochemistry__dpp-of-lec-02",
+        "title": "DPP of Lec 02",
+        "order": 2,
+        "sourcePdfName": "Electrochemistry___DPP_of_Lec_2_a8a93aef.pdf",
+        "questionCount": 29,
+        "verifiedCount": 29
+      },
+      {
+        "id": "pc-electrochemistry__dpp-of-lec-03",
+        "title": "DPP of Lec 03",
+        "order": 3,
+        "sourcePdfName": "Electrochemistry___DPP_of_Lec_3_f1af31b6.pdf",
+        "questionCount": 15,
+        "verifiedCount": 15
+      },
+      {
+        "id": "pc-electrochemistry__dpp-of-lec-04",
+        "title": "DPP of Lec 04",
+        "order": 4,
+        "sourcePdfName": "Electrochemistry___DPP_of_Lec_4_0bcbad26.pdf",
+        "questionCount": 19,
+        "verifiedCount": 19
+      },
+      {
+        "id": "pc-electrochemistry__dpp-of-lec-05",
+        "title": "DPP of Lec 05",
+        "order": 5,
+        "sourcePdfName": "Electrochemistry___DPP_of_Lec_5_085c4307.pdf",
+        "questionCount": 26,
+        "verifiedCount": 26
+      },
+      {
+        "id": "pc-electrochemistry__dpp-of-lec-06",
+        "title": "DPP of Lec 06",
+        "order": 6,
+        "sourcePdfName": "Electrochemistry___DPP_of_Lec_6_18e50ce9.pdf",
+        "questionCount": 32,
+        "verifiedCount": 32
+      },
+      {
+        "id": "pc-electrochemistry__dpp-of-lec-08",
+        "title": "DPP of Lec 08",
+        "order": 8,
+        "sourcePdfName": "Electrochemistry___DPP_of_Lec_8_0ef19e01.pdf",
+        "questionCount": 41,
+        "verifiedCount": 41
+      },
+      {
+        "id": "pc-electrochemistry__dpp-of-lec-09",
+        "title": "DPP of Lec 09",
+        "order": 9,
+        "sourcePdfName": "Electrochemistry___DPP_of_Lec_9_eb303055.pdf",
+        "questionCount": 39,
+        "verifiedCount": 39
+      },
+      {
+        "id": "pc-electrochemistry__extra-dpp-01",
+        "title": "Extra DPP 01",
+        "order": 101,
+        "sourcePdfName": "Electrochemistry__Extra_DPP-01_ef811134.pdf",
+        "questionCount": 30,
+        "verifiedCount": 30
+      },
+      {
+        "id": "pc-electrochemistry__extra-dpp-02",
+        "title": "Extra DPP 02",
+        "order": 102,
+        "sourcePdfName": "Electrochemistry__DPP_Extra_DPP_-02_9af43b7d.pdf",
+        "questionCount": 27,
+        "verifiedCount": 27
+      }
+    ]
+  },
+  {
+    "id": "pc-chemical-kinetics",
+    "slug": "chemical-kinetics",
+    "subject": "Chemistry",
+    "branch": "Physical Chemistry",
+    "title": "Chemical Kinetics",
+    "order": 9,
+    "classQuestionCount": 85,
+    "dppCount": 4,
+    "dppQuestionCount": 163,
+    "dpps": [
+      {
+        "id": "pc-chemical-kinetics__dpp-of-lec-03",
+        "title": "DPP of Lec 03",
+        "order": 3,
+        "sourcePdfName": "Chemical_Kinetics___DPP_of_Lec_3_4caa6a4e.pdf",
+        "questionCount": 24,
+        "verifiedCount": 24
+      },
+      {
+        "id": "pc-chemical-kinetics__dpp-of-lec-04",
+        "title": "DPP of Lec 04",
+        "order": 4,
+        "sourcePdfName": "Chemical_Kinetics___DPP_of_Lec_4_b27b334e.pdf",
+        "questionCount": 52,
+        "verifiedCount": 52
+      },
+      {
+        "id": "pc-chemical-kinetics__dpp-of-lec-05",
+        "title": "DPP of Lec 05",
+        "order": 5,
+        "sourcePdfName": "Chemical_Kinetics___DPP_of_Lec_5_a9b62eea.pdf",
+        "questionCount": 53,
+        "verifiedCount": 53
+      },
+      {
+        "id": "pc-chemical-kinetics__dpp-of-lec-06",
+        "title": "DPP of Lec 06",
+        "order": 6,
+        "sourcePdfName": "Chemical_Kinetics___DPP_of_Lec_6_4b63f92e.pdf",
+        "questionCount": 34,
+        "verifiedCount": 34
+      }
+    ]
+  }
+]

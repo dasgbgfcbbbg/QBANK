@@ -1,0 +1,98 @@
+{
+  "generatedAt": "2026-12-03T08:09:10.835Z",
+  "totalPdfs": 81,
+  "totalPages": 1953,
+  "pagesProcessed": 1953,
+  "totalQuestions": 3334,
+  "classQuestionCount": 1228,
+  "dppQuestionCount": 2106,
+  "imagesExtracted": 5110,
+  "answerKeysMatched": 2501,
+  "solutionsMatched": 2082,
+  "duplicatesDetected": 23,
+  "questionsRequiringVerification": 833,
+  "failedOrIncompletePages": [],
+  "byChapter": [
+    {
+      "chapterId": "pc-some-basic-concepts",
+      "title": "Some Basic Concepts of Chemistry",
+      "classQuestions": 236,
+      "dppSheets": 16,
+      "dppQuestions": 378,
+      "verifiedKeys": 602,
+      "unverifiedKeys": 12
+    },
+    {
+      "chapterId": "pc-structure-of-atom",
+      "title": "Structure of Atom",
+      "classQuestions": 132,
+      "dppSheets": 5,
+      "dppQuestions": 192,
+      "verifiedKeys": 192,
+      "unverifiedKeys": 132
+    },
+    {
+      "chapterId": "pc-thermodynamics",
+      "title": "Thermodynamics & Thermochemistry",
+      "classQuestions": 178,
+      "dppSheets": 11,
+      "dppQuestions": 320,
+      "verifiedKeys": 491,
+      "unverifiedKeys": 7
+    },
+    {
+      "chapterId": "pc-chemical-equilibrium",
+      "title": "Chemical Equilibrium",
+      "classQuestions": 101,
+      "dppSheets": 4,
+      "dppQuestions": 135,
+      "verifiedKeys": 135,
+      "unverifiedKeys": 101
+    },
+    {
+      "chapterId": "pc-ionic-equilibrium",
+      "title": "Ionic Equilibrium",
+      "classQuestions": 121,
+      "dppSheets": 8,
+      "dppQuestions": 249,
+      "verifiedKeys": 249,
+      "unverifiedKeys": 121
+    },
+    {
+      "chapterId": "pc-redox-reaction",
+      "title": "Redox Reactions",
+      "classQuestions": 76,
+      "dppSheets": 5,
+      "dppQuestions": 127,
+      "verifiedKeys": 127,
+      "unverifiedKeys": 76
+    },
+    {
+      "chapterId": "pc-solutions",
+      "title": "Solutions",
+      "classQuestions": 191,
+      "dppSheets": 10,
+      "dppQuestions": 284,
+      "verifiedKeys": 284,
+      "unverifiedKeys": 191
+    },
+    {
+      "chapterId": "pc-electrochemistry",
+      "title": "Electrochemistry",
+      "classQuestions": 108,
+      "dppSheets": 9,
+      "dppQuestions": 258,
+      "verifiedKeys": 258,
+      "unverifiedKeys": 108
+    },
+    {
+      "chapterId": "pc-chemical-kinetics",
+      "title": "Chemical Kinetics",
+      "classQuestions": 85,
+      "dppSheets": 4,
+      "dppQuestions": 163,
+      "verifiedKeys": 163,
+      "unverifiedKeys": 85
+    }
+  ]
+}
