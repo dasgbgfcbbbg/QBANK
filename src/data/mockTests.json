@@ -9,7 +9,7 @@
     "maxMarks": 720,
     "durationMinutes": 180,
     "questionCount": 180,
-    "verifiedCount": 0,
+    "verifiedCount": 180,
     "sections": [
       {
         "subject": "Physics",
@@ -17,7 +17,7 @@
         "questionStart": 1,
         "questionEnd": 45,
         "questionCount": 45,
-        "verifiedCount": 0
+        "verifiedCount": 45
       },
       {
         "subject": "Chemistry",
@@ -25,7 +25,7 @@
         "questionStart": 46,
         "questionEnd": 90,
         "questionCount": 45,
-        "verifiedCount": 0
+        "verifiedCount": 45
       },
       {
         "subject": "Botany",
@@ -33,7 +33,7 @@
         "questionStart": 91,
         "questionEnd": 135,
         "questionCount": 45,
-        "verifiedCount": 0
+        "verifiedCount": 45
       },
       {
         "subject": "Zoology",
@@ -41,7 +41,7 @@
         "questionStart": 136,
         "questionEnd": 180,
         "questionCount": 45,
-        "verifiedCount": 0
+        "verifiedCount": 45
       }
     ]
   }

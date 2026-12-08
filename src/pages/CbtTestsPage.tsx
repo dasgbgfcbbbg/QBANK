@@ -55,7 +55,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
       setSelectedMockTestId(mt?.id ?? '');
       setQuestionCount(mt?.questionCount ?? 180);
       setDurationMinutes(mt?.durationMinutes ?? 180);
-      setAllowUnverifiedPractice(true);
+      setAllowUnverifiedPractice(mt ? mt.verifiedCount < mt.questionCount : false);
     } else if (nextMode === 'full_syllabus') {
       setTitle('Full Syllabus Mock Test');
       setSelectedSubjects([...ALL_SUBJECTS]);
@@ -212,7 +212,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
       questionCount: pool.length,
       durationMinutes: durationMins,
       markingScheme: defaultMarkingScheme,
-      allowUnverifiedPractice: true,
+      allowUnverifiedPractice: pool.some((q) => q.verificationStatus !== 'VERIFIED'),
     };
     onLaunchTest(config, pool);
   };
@@ -389,7 +389,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
                     const mt = mockTests[0];
                     setSelectedMockTestId(mt?.id ?? '');
                     setSelectedSubjects([...ALL_SUBJECTS]);
-                    setAllowUnverifiedPractice(true);
+                    setAllowUnverifiedPractice(mt ? mt.verifiedCount < mt.questionCount : false);
                     if (mt) {
                       setQuestionCount(mt.questionCount);
                       setDurationMinutes(mt.durationMinutes);

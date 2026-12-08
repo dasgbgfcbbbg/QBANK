@@ -74,7 +74,7 @@ interface NeetPrepSchema extends DBSchema {
 
 const DB_NAME = 'neet2027_prep_db';
 const DB_VERSION = 1;
-const BUNDLE_SEED_VERSION = '2027.5.0';
+const BUNDLE_SEED_VERSION = '2027.6.0';
 
 let dbPromise: Promise<IDBPDatabase<NeetPrepSchema>> | null = null;
 
