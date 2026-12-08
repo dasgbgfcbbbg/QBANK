@@ -44484,12 +44484,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "In any chemical reaction, equilibrium is supposed to be established when: Mutually opposite reactions occur. Concentration of reactants and resulting products are equal. Velocity of mutual opposite reactions become equal. The temperature of mutual opposite reactions becomes equal. 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3)",
+    "solutionText": "(3) — Rates of opposite reactions become equal.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "50563344017935b4",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_2",
@@ -44513,12 +44515,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "X ⇌ Y reaction is said to be in equilibrium, when: Only 10% conversion x to y takes place Complete conversion of x to y takes place Only 50% conversion of x to y takes place The rate of change of x to y is becomes equal to the rate of change of y to x in the system 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4)",
+    "solutionText": "(4) — Forward rate = reverse rate.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "6afa0d5b5409ebb6",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_3",
@@ -44536,18 +44540,20 @@
     ],
     "originalQuestionNumber": "Q3",
     "orderIndex": 3,
-    "questionType": "subjective_or_mcq",
+    "questionType": "mcq",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q003_p5.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction, H 2 (g) + I 2 (g)  2HI(g) Attainment of equillibrium is predicted correctly by: 1 3 2 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3)",
+    "solutionText": "(3) — H2 and I2 decrease from initial values while HI starts at 0 and increases until equilibrium lines flatten.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "cdc8a7549d2859c5",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_4",
@@ -44571,12 +44577,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The number of correct statements involving equilibria in physical process from the following is Equilibrium is possible only in a closed system at a given temperature Both the opposing processes occur at the same rate When equilibrium is attained at a given temperature, the value of all its parameters became equal For dissolution of solids in liquids, the solubility is constant at a given temperature 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3)",
+    "solutionText": "(3) — Statements 1, 2, 4 are correct; 3 is wrong.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "f8781bb4ad1bb604",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_5",
@@ -44600,12 +44608,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the equilibrium A  B, the variation of the rate of the forward (a) and reverse (b) reaction with time is given by: 1 3 2 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4)",
+    "solutionText": "(4) — Forward rate (a) decreases and reverse rate (b) increases until both become equal at equilibrium.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "7a5ef1dd8dbdfc93",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_6",
@@ -44629,12 +44639,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "What should be the active mass in g mol L – 1 when 0.585 g NaCl is present in 100 mL aqueous solution 0.1 0.5 1.0 2.0 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) 0.1",
+    "solutionText": "(1) 0.1 — 0.01 mol / 0.1 L",
+    "verificationStatus": "VERIFIED",
     "contentHash": "5a8aebdf8f73cbe3",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_7",
@@ -44658,12 +44670,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Assertion: The active mass of pure solids and pure liquids is taken as unity. Reason: The active mass of pure solids and pure liquids depends on density and molecular mass. The density and molecular mass of pure solids and pure liquids are constant. Both Assertion and Reason are true and Reason is correct explanation of Assertion Both Assertion and Reason are true and Reason is not correct explantation of Assertion Assertion is true Reason is false Reason is true Assertion is false 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1)",
+    "solutionText": "(1) — Both true; R explains A.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "b214dc9949129851",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_8",
@@ -44687,12 +44701,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For a reversible reaction, the rate constant for forward and backward reactions are 2.38 × 10 – 4 and 8.15 × 10 – 5 respectively. The equilibrium constant for the reaction is: 0.342 2.92 0.292 3.42 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 2.92",
+    "solutionText": "(2) 2.92 — K = kf/kb",
+    "verificationStatus": "VERIFIED",
     "contentHash": "200eb02e5505726d",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_9",
@@ -44716,12 +44732,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The equilibrium constant expression for the equilibrium 2NH 3 (g) + 2O 2 (g) ⇌ N 2 O(g) + 3H 2 O(g) is K C = N 2 O H 2 O 3 NH 3 O 2 K C = H 2 O 3 N 2 O NH 3 2 O 2 2 K C = NH 3 2 O 2 2 N 2 O H 2 O 3 K C = NH 3 O 2 N 2 O H 2 O 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2)*",
+    "solutionText": "(2)* — Kc = [N2O][H2O]^3 / ([NH3]^2[O2]^2) — confirmed at option (2) on slide.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "905342e63138ea86",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_10",
@@ -44745,12 +44763,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "At 3000 K, the equilibrium pressures of CO 2 , CO and O 2 are 0.6,0.4 and 0.2 atm respectively. K p for the reaction, 2CO 2 ⇌ 2CO + O 2 is: 0.089 0.0533 0.133 0.177 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) 0.089",
+    "solutionText": "(1) 0.089 — (0.4)^2(0.2)/(0.6)^2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "9ed99910f01ee160",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_11",
@@ -44774,12 +44794,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "On a given condition, the equilibrium concentration of HI, H 2 and I 2 are 0.80, 0.10 and 0.10 mole/litre. The equilibrium constant for the reaction will be H 2 (g) + I 2 (g) ⇌ 2HI(g) 64 12 8 0.8 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) 64",
+    "solutionText": "(1) 64 — 0.8^2/(0.1 x 0.1)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "3887ecd78430a951",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_12",
@@ -44803,12 +44825,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "A quantity of PCl 5 was heated in a 10 litre vessel at 250 o C; PCl 5 (g) ⇌ PCl 3 (g) + Cl 2 (g). At equilibrium the vessel contains 0.1 mole of PCl 5 , 0.2 moles of PCl 3 and 0.2 moles of Cl 2 . The equilibrium constant of the reaction is: 0.02 0.05 0.04 0.025 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 0.04",
+    "solutionText": "(3) 0.04 — (0.02)(0.02)/0.01",
+    "verificationStatus": "VERIFIED",
     "contentHash": "834a38e7eb2607ca",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_13",
@@ -44832,12 +44856,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the equilibrium N 2 + 3H 2 ⇌ 2NH 3 , K C at 1000K is 2.37 × 10 – 3 . If at equilibrium [N 2 ] = 2M, [H 2 ] = 3M, the concentration of NH 3 is: 0.00358 M 0.0358 M 0.358 M 3.58 M 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 0.358 M",
+    "solutionText": "(3) 0.358 M — sqrt(2.37e-3 x 2 x 27)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "a47f899b3cae4e0a",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_14",
@@ -44855,18 +44881,20 @@
     ],
     "originalQuestionNumber": "Q14",
     "orderIndex": 14,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q014_p16.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "If 8.5 g ammonia Gas is present in a vessel of 0.5 L capacity then find out the active mass of ammonia. Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "1 mol/L",
+    "solutionText": "1 mol/L — 0.5 mol / 0.5 L = 1 mol/L",
+    "verificationStatus": "VERIFIED",
     "contentHash": "83bc03c55f27a507",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 1,
+    "answerUnit": "mol/L"
   },
   {
     "id": "cq_chemical-equilibrium_15",
@@ -44890,12 +44918,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Calculate the active mass of 40 g NaCl(s)? (NaCl = 58.5) 0.68 1 2 4 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 1",
+    "solutionText": "(2) 1 — Pure solid = 1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "b56c0ff19036e8d5",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_16",
@@ -44919,12 +44949,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "In a chemical equilibrium, the rate constant for the backward reaction is 7.5  10 – 4 and the equilibrium constant is 1.5. The rate constant for the forward reaction is: 2  10 – 3 5  10 – 4 1 . 12  10 – 3 9 . 0  10 – 4 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 1.12 x 10^-3",
+    "solutionText": "(3) 1.12 x 10^-3",
+    "verificationStatus": "VERIFIED",
     "contentHash": "7f9a9b794b493538",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_17",
@@ -44948,12 +44980,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "An equilibrium mixture of the reaction 2H 2 S(g) ⇌ 2H 2 (g) + S 2 (g) has 0.5 mole H 2 S, 0.10 mole H 2 and 0.4 mole S 2 in one litre vessel. The value of equilibrium constant (K) in mole litre – 1 is 0.004 0.008 0.016 0.160 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 0.016",
+    "solutionText": "(3) 0.016 — (0.1)^2(0.4)/(0.5)^2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "9dafe15e95dd2fb3",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_18",
@@ -44977,12 +45011,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction 2C (s) ⇌ CO 2(g) → 2CO (g) the partial pressure of CO 2 and CO are 2.0 and 4.0 atm respectively at equilibrium. The K p for the reaction is 0.5 4.0 8.0 32.0 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 8.0",
+    "solutionText": "(3) 8.0 — 4^2/2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "d03d0b7ccf7506bd",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_19",
@@ -45006,12 +45042,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "In the reaction, A + B ⇌ 2C, at equilibrium, the concentration of A and B is 0.20 mol L – 1 each and that of C was found to be 0.60 mol L – 1 . The equilibrium constant of the reaction is 2.4 18 4.8 9 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4) 9",
+    "solutionText": "(4) 9 — 0.36/0.04",
+    "verificationStatus": "VERIFIED",
     "contentHash": "9f87138c1d8c5429",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_20",
@@ -45035,12 +45073,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction CO(g) + Cl 2 (g) ⇌ COCl 2 (g), the 𝐊 𝐩 𝐊 𝐜 is equal to: RT 1 1 RT RT 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) 1/RT",
+    "solutionText": "(1) 1/RT — Delta n = -1; option (1) on slide is 1/RT.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "98552944b65a0d02",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_21",
@@ -45064,12 +45104,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction 2NO 2(g) ⇌ 2NO (g) + O 2(g) (K c = 1.8  10 – 6 at 184 o C), (R = 0.0831 kJ/(mol. K)) When K p and K c are compared at 184 o C it is found that K p is greater than K c K p is less than K c K p = K e Whether K p is greater than, less than or equal to K c depends upon the total gas pressure 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) Kp > Kc",
+    "solutionText": "(1) Kp > Kc — Delta n = +1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "8510f5626b2daebf",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_22",
@@ -45093,12 +45135,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "In which of the following equilibrium equation, K P > K C ? 2 SO 3 (g) ⇌ 2 SO 2 (g) + O 2 (g) PCl 3 (g) + Cl 2 (g) ⇌ PCl 5 (g) H 2 (g) + I 2 (g) ⇌ 2 HI 3 (g) N 2 (g) + 3 H 2 (g) ⇌ 2 NH 3 (g) 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1)",
+    "solutionText": "(1) — 2SO3 to 2SO2 + O2, Delta n = +1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "077b803c62803ac4",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_23",
@@ -45122,12 +45166,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "At 1000 K, the value of K P for the reaction: A(g) + 2B(g) ⇌ 3C(g) + D(g) is 0.5 atm. The value of K C in terms of R would be 20000 R 0 . 02 R 5  10 – 5 R 5  10 – 5 R – 1 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4)*",
+    "solutionText": "(4)* — Kc = 0.5/(1000R) = 5 x 10^-4 R^-1 (printed exponent on slide option (4) is -5).",
+    "verificationStatus": "VERIFIED",
     "contentHash": "f2ba2fa72093b7fc",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_24",
@@ -45151,12 +45197,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "In which of the following equilibrium equation, K p > K c ? 2SO 3(g) ⇌ 2SO 2(g) + O 2(g) PCl 3(g) + Cl 2(g) ⇌ PCl 5(g) H 2(g) + I 2(g) ⇌ 2HI (g) N 2(g) + 3H 2(g) ⇌ 2NH 3(g) 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1)",
+    "solutionText": "(1) — Delta n = +1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "f14ad0335a5539e3",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_25",
@@ -45180,12 +45228,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For which reaction is K p = K c : 2NOCl(g) ⇌ 2NO(g) + Cl 2 (g) N 2 (g) + 3H 2 (g) ⇌ 2NH 3 (g) H 2 (g) + Cl 2 (g) ⇌ 2HCl(g) 2SO 2 (g) + O 2 (g) ⇌ 2SO 3 (g) 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) H2 + Cl2 to 2HCl",
+    "solutionText": "(3) H2 + Cl2 to 2HCl — Delta n = 0",
+    "verificationStatus": "VERIFIED",
     "contentHash": "63e601239f94591a",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_26",
@@ -45209,12 +45259,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For a gaseous reaction, 2A + 3B ⇌ 2C, which is correct? log K P K C − log 1 RT = 0 log K P K C − 3 log 1 RT = 0 log K P K C + 3 log 1 RT = 0 log K P K C + 2 log 1 RT = 0 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2)",
+    "solutionText": "(2) — Delta n = -3",
+    "verificationStatus": "VERIFIED",
     "contentHash": "61d8e3cb3a613ef0",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_27",
@@ -45238,12 +45290,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "A reversible reaction having two reactants in equilibrium if the concentration of reactants are doubled, the equilibrium constant will: Become 4 times Become 1 4 th times Become 1 4 th times Remains the same 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4) K remains same",
+    "solutionText": "(4) K remains same",
+    "verificationStatus": "VERIFIED",
     "contentHash": "192e6ffa67193b34",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_28",
@@ -45267,12 +45321,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The equilibrium constant K C for the reaction H 2 (g) + I 2 (g) ⇌ 2HI(g) at 700 K is 49. What is the equilibrium constant for the reaction 𝐇𝐈 𝐠 ⇌ 𝟏 𝟐 𝐇 𝟐 𝐠 + 𝟏 𝟐 𝐈 𝟐 𝐠 at same temperature? 49 0.005 0.143 14.3 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 0.143",
+    "solutionText": "(3) 0.143 — 1/sqrt(49)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "5f63648b4bf6b471",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_29",
@@ -45296,12 +45352,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Consider the following reversible chemical reactions: A 2 (g) + B 2 (g) ⇌ 𝐊 𝟏 2AB(g) … (a) 6AB(g) ⇌ 𝐊 𝟐 3A 2 (g) + 3B 2 (g) … (b) The relation between K 1 and K 2 is K 1 K 2 = 1 3 K 2 = K 1 3 K 2 = K 1 – 3 K 1 K 2 = 3 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) K2 = K1^-3",
+    "solutionText": "(3) K2 = K1^-3",
+    "verificationStatus": "VERIFIED",
     "contentHash": "38fa0aefb314407c",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_30",
@@ -45325,12 +45383,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "A + B ⇌ C + 2D equilibrium constant = K 1 , A + E ⇌ C + F equilibrium constant = K 2 . Then equilibrium constant for the reaction 2D + E ⇌ B + F will be: K 1 + K 2 K 1  K 2 K 1 K 2 K 2 K 1 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4) K2/K1",
+    "solutionText": "(4) K2/K1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "54c6f2792f5e7e17",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_31",
@@ -45354,12 +45414,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The equilbrium constant for the reaction: N 2 (g) + O 2 (g) ⇌ 2NO(g) at 2000 K is 4 × 10 4 . In presence of catalyst the equilibrium is established ten times faster at the same temperature. What is the value of equilibrium constant in presence of catalyst: 40 × 10 – 4 4 × 10 – 4 4 × 10 4 None 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 4 x 10^4",
+    "solutionText": "(3) 4 x 10^4 — Catalyst does not change K.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "a7de05fbd501ae83",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_32",
@@ -45383,12 +45445,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "When the two reactions occur at the same rate, the system reaches a state of completion a state of equilibrium 90 % completion 50 % completion 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) Equilibrium",
+    "solutionText": "(2) Equilibrium",
+    "verificationStatus": "VERIFIED",
     "contentHash": "1f45e5dd8862ae5a",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_33",
@@ -45412,12 +45476,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For PCl 3(g) + Cl 2(g) ⇌ PCl 5(g) , 2K P = K C is possible When: T = 6.09 K T = 12.18 K T = 24.36 K T = 25.2 K 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 24.36 K",
+    "solutionText": "(3) 24.36 K — Kc = KpRT, RT = 2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "89c78ec860745d02",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_34",
@@ -45441,12 +45507,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reactions: A ⇌ B; K 1 = 2 B ⇌ C; K 2 = 4, C ⇌ D; K 3 = 6 K C for the reaction A ⇌ D: 12 4 / 3 24 48 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4) 48",
+    "solutionText": "(4) 48 — 2 x 4 x 6",
+    "verificationStatus": "VERIFIED",
     "contentHash": "2a5afbf5e75b2b9e",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_35",
@@ -45470,12 +45538,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "If the equilibrium constant of the reversible reaction 𝐇𝐈 𝐠 ⇌ 𝟏 𝟐 𝐇 𝟐 𝐠 + 𝟏 𝟐 𝐈 𝟐 𝐠 is 7.4, the equilibrium constant for the reversible reaction 𝟐𝐇𝐈 ( 𝐠 ) ⇌ 𝐇 𝟐 ( 𝐠 ) + 𝐈 𝟐 ( 𝐠 ) will be – √ 7.4 54.76 14.8 7.4 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 54.76",
+    "solutionText": "(2) 54.76 — 7.4^2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "c5c98b7d2170c658",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_36",
@@ -45499,12 +45569,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The equilibrium constant (K P ) for the reaction PCl 5 (g) ⇌ PCl 3 (g) + Cl 2 (g) is 16. If the volume of the container is reduced to one-half of its original volume, the value of K P for the reaction at the same temperature will be: 32 64 16 4 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 16",
+    "solutionText": "(3) 16 — K depends only on temperature.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "a2798c2c15990094",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_37",
@@ -45528,12 +45600,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For homogeneous gas reaction 4NH 3 + 5O 2 → 4NO + 6H 2 O. The equilibrium constant K c has the unit of (concentration) 1 (concentration) – 1 (concentration) 9 (concentration) 10 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) (conc)^1",
+    "solutionText": "(1) (conc)^1 — Delta n = +1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "1bcb26f6347e299f",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_38",
@@ -45557,12 +45631,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction 2NH 3 ⇌ N 2(g) + 3H 2(g) the unit of K P will be- ( atm ) – 2 ( atm ) 2 ( atm ) 3 atm 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) atm^2",
+    "solutionText": "(2) atm^2 — Delta n = +2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "b6bc5a718c585fff",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_39",
@@ -45586,12 +45662,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction 𝟐𝐍𝐎 𝟐 𝐠 + 𝟏 𝟐 𝐎 𝟐 𝐠 ⇌ 𝐍 𝟐 𝐎 𝟓 𝐠 , if the equilibrium constant is K p , then the equilibrium constant for the reaction. 2N 2 O 5 ⇌ 4NO 2 (g) + O 2 (g) would be: K p 2 2 K p 1 K p 2 1 K p 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 1/Kp^2",
+    "solutionText": "(3) 1/Kp^2 — Reverse and doubled -> 1/Kp^2 at option (3) on slide.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "5a9bc1d12035cba6",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_40",
@@ -45615,12 +45693,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Assertion: In the presence a catalyst, the value of equilibrium constant K increases. Reason: Catalyst increases the rate of forward and backward reaction the same extent. Both Assertion and Reason are true and Reason is correct explantation of Assertion Both Assertion and Reason are true and Reason is not correct explantation of Assertion Assertion is true Reason is false Reason is true Assertion is false 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4)",
+    "solutionText": "(4) — A false, R true",
+    "verificationStatus": "VERIFIED",
     "contentHash": "a3af514ebdd468a6",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_41",
@@ -45644,12 +45724,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The role of a catalyst in a chemical reaction is: To help attain equilibrium in a short time. To affect the state of equilibrium To shift the equilibrium in such a way so as to increase the concentration of the product Both (1) and (2) 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1)",
+    "solutionText": "(1) — Helps attain equilibrium sooner.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "fd13981f5fd82193",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_42",
@@ -45673,12 +45755,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "8 g hydrogen is present in a vessel of 1 L capacity, Find out the active mass of hydrogen. 1 mol L – 1 4 mol L – 1 0 . 5 mol L – 1 2 . 5 mol L – 1 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 4 mol/L",
+    "solutionText": "(2) 4 mol/L",
+    "verificationStatus": "VERIFIED",
     "contentHash": "c4b711daa5b44381",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_43",
@@ -45703,11 +45787,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "If the figure shown below reactant A (represented by square) is in equilibrium with product B (represented by circle). The equilibrium constant is: 8 2 4 1 1 2 3 4 Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "Stoichiometry / count ambiguous",
+    "solutionText": "Stoichiometry / count ambiguous — Diagram shows 6 squares (A) and 11 circles (B) without stoichiometry coefficient specified.",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "58902934e2c680fb",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_44",
@@ -45731,12 +45817,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction Fe 2 N(s) + 𝟑 𝟐 H 2 (g) = 2Fe(s) + NH 3 (s) K c = K p (RT) K c = K p (RT) – 1/2 K c = K p (RT) 1/2 K c = K p (RT) 3/2 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) Kc = Kp(RT)^1/2",
+    "solutionText": "(3) Kc = Kp(RT)^1/2 — Delta n = -1/2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "4907931528ffd58b",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_45",
@@ -45760,12 +45848,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The value of K p /K c for the following reactions at 300 K are respectively: (At 300 K, RT  24.62 dm 3 atm mol – 1 ) N 2 (g) + O 2 (g)  2NO(g) N 2 O 4 (g)  2NO 2 (g) N 2 (g) + 3H 2 (g)  2NH 3 (g) 1, 24.62 dm 3 atm mol – 1 , 606.0 dm 6 atm 2 mol – 2 1, 24.62 dm 3 atm mol – 1 , 1.65 dm – 6 atm – 2 mol 2 1, 4.1 × 10 – 2 dm – 3 atm – 1 mol, 606.0 dm 6 atm 2 mol – 2 24.62 dm 3 atm mol – 1 , 606.0 dm 6 atm 2 atm 2 mol – 2 , 1.65 × 10 – 3 dm – 6 atm – 2 mol 2 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2)",
+    "solutionText": "(2) — 1; 24.62; 1.65 x 10^-3 (Delta n = 0, +1, -2).",
+    "verificationStatus": "VERIFIED",
     "contentHash": "a11ea73ed0275722",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_46",
@@ -45790,11 +45880,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction: CO 2 (g) + H 2 (g) ⇌ CO(g) + H 2 O(g), K eq is 0.63 at 727 o C and 1.26 at 927 o C. What is the average  H for the temperature range considered? What is the value of K eq at 1227 o C? Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "34.6 kJ/mol; K = 2.52",
+    "solutionText": "34.6 kJ/mol; K = 2.52 — ln(1.26/0.63) with T = 1000 and 1200 K; then T = 1500 K.",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "ad520d3c44ae3680",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_47",
@@ -45812,18 +45904,20 @@
     ],
     "originalQuestionNumber": "Q47",
     "orderIndex": 47,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q047_p49.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The equilibrium constant for the reaction A(s)  M(s) + 𝟏 𝟐 O 2 (g) is K p = 4. At equilibrium, the partial pressure of O 2 is _________ atm. (Round off to the Nearest Integer). Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "16 atm",
+    "solutionText": "16 atm — Kp = p^(1/2) = 4 -> p(O2) = 16 atm",
+    "verificationStatus": "VERIFIED",
     "contentHash": "3b8663624e9a9106",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 16,
+    "answerUnit": "atm"
   },
   {
     "id": "cq_chemical-equilibrium_48",
@@ -45841,18 +45935,20 @@
     ],
     "originalQuestionNumber": "Q48",
     "orderIndex": 48,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q048_p50.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "N 2 (g) + 3H 2 (g)  2NH 3 (g), K 1 = 4 × 10 5 N 2 (g) + O 2 (g)  2NO(g), K 2 = 1.6 × 10 12 H 2 (g) + 𝟏 𝟐 O 2 (g)  H 2 O(g), K 3 = 1.0 × 10 – 13 Based on above equilibria, the equilibrium constant of the reaction At 298 K, 2NH 3 (g) + 𝟓 𝟐 O 2 (g)  2NO(g) + 3H 2 O(g) is _________ × 10 – 33 (Nearest integer) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "4",
+    "solutionText": "4 — K2 K3^3 / K1 = 4 x 10^-33",
+    "verificationStatus": "VERIFIED",
     "contentHash": "45c2e090c9462e8d",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 4,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_49",
@@ -45870,18 +45966,20 @@
     ],
     "originalQuestionNumber": "Q49",
     "orderIndex": 49,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q049_p51.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "At 298 K, the equilibrium constant is 2 × 10 15 for the reaction: Cu(s) + 2Ag + (aq)  Cu 2+ (aq) + 2Ag(s) The equilibrium constant for the reaction 𝟏 𝟐 Cu 2+ (aq) + Ag(s)  𝟏 𝟐 Cu(s) + Ag + (aq) is x × 10 – 8 . The value of x is _____. (Nearest Integer) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "2",
+    "solutionText": "2 — (1 / 2e15)^(1/2) = 2.2 x 10^-8 -> nearest integer 2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "687615c0797cfa55",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 2,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_50",
@@ -45899,18 +45997,20 @@
     ],
     "originalQuestionNumber": "Q50",
     "orderIndex": 50,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q050_p52.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction N 2 O 4 (g)  2NO 2 (g), K p = 0.492 atm at 300K. K c for the reaction at same temperature is___ × 10 – 2 . (Given: R = 0.082 L atm mol – 1 K – 1 ) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "2",
+    "solutionText": "2 — 0.492 / (0.082 x 300) = 0.02 = 2 x 10^-2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "4d7e9e9d51fe0675",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 2,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_51",
@@ -45928,18 +46028,20 @@
     ],
     "originalQuestionNumber": "Q51",
     "orderIndex": 51,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q051_p53.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Consider the reaction N 2 O 4 (g)  2NO 2 (g). The temperature at which K C = 20.4 and K p = 600. 1, is_______ K. (Round off to the nearest integer). [Assume all gases are ideal and R = 0.0831 L bar mol – 1 K – 1 ] Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "354 K",
+    "solutionText": "354 K — RT = Kp / Kc = 600.1 / 20.4 = 29.42 -> T = 354 K",
+    "verificationStatus": "VERIFIED",
     "contentHash": "710b98fbe7be85c2",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 354,
+    "answerUnit": "K"
   },
   {
     "id": "cq_chemical-equilibrium_52",
@@ -45957,18 +46059,20 @@
     ],
     "originalQuestionNumber": "Q52",
     "orderIndex": 52,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q052_p54.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Consider the following reaction at 298 K. 𝟑 𝟐 𝐎 𝟐(𝐠)  𝐎 𝟑(𝐠) ⋅ 𝐊 𝐏 = 𝟐. 𝟒𝟕 × 𝟏𝟎 −𝟐𝟗 𝚫 𝐫 𝐆 𝚯 for the reaction is kJ. (Given 𝐑 = 𝟖. 𝟑𝟏𝟒𝐉𝐊 −𝟏 𝐦𝐨𝐥 −𝟏 ) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "163 kJ",
+    "solutionText": "163 kJ — -RT ln K, K = 2.47e-29 -> +163 kJ",
+    "verificationStatus": "VERIFIED",
     "contentHash": "c0f754bf41ac9ffa",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 163,
+    "answerUnit": "kJ"
   },
   {
     "id": "cq_chemical-equilibrium_53",
@@ -45992,12 +46096,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "If the value of an equilibrium constant for a particular reaction is 1.6  10 12 , then at equilibrium the system will contain All reactants Mostely reactants Mostly products Similar amounts of reactants and products 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) Mostly products",
+    "solutionText": "(3) Mostly products",
+    "verificationStatus": "VERIFIED",
     "contentHash": "348735f6274bd17e",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_54",
@@ -46021,12 +46127,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Which oxide of Nitrogen is most stable: 2 NO 2 (g) ⇌ N 2 (g) + 2 O 2 (g) ; K = 6 . 7  10 16 mol L – 1 2 NO (g) ⇌ N 2 (g) + O 2 (g) ; K = 2 . 2  10 30 2 N 2 O 5 (g) ⇌ 2 N 2 (g) + 5 O 2 (g) ; K = 1 . 2  10 34 mol 5 L – 5 2 N 2 O (g) ⇌ 2 N 2 (g) + O 2 (g) ; K = 3 . 5  10 33 mol L – 1 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) NO2",
+    "solutionText": "(1) NO2 — Smallest decomposition K.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "9b9cd06ddf5a9c33",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_55",
@@ -46051,11 +46159,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "The value of K C for the reaction 2A ⇌ B + C is 2  10 – 3 . At a given time, the composition of reaction mixture is [A] = [B] = [C] = 3  10 – 4 M. In which direction the reaction will proceed? Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "Backward",
+    "solutionText": "Backward — Q = 1 > Kc",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "a4907dc78b321f8d",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_56",
@@ -46080,11 +46190,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "Consider the reaction SO 2 Cl 2 (g) → SO 2 (g) + Cl 2 (g); at 375°C, the value of equilibrium constant for the reaction is 0.0032. It was observed that concentration of the three species is 0.050 mol/l each at a certain instant. Discuss what will happen in the reaction vessel? Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "Backward",
+    "solutionText": "Backward — Q = 0.05 > K = 0.0032, so reaction moves to reactants.",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "00f72228008a9340",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_57",
@@ -46108,12 +46220,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The equilibrium of the reaction N 2(g) 3H 2(g) → 2NH 3(g) will be shifted to the right when: K p < Q Q < K p Q = K p Q < 2K p 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) Q < Kp",
+    "solutionText": "(2) Q < Kp",
+    "verificationStatus": "VERIFIED",
     "contentHash": "ddf5dfa1551c76d0",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_58",
@@ -46138,11 +46252,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "Consider the graph of Gibbs free energy G vs Extent of reaction. The number of statement/s from the following which are true with respect to points (a), (b) and (c) is... Reaction is spontaneous at (a) and (b) Reaction is at equilibrium at point (b) and nonspontaneous at point (c) Reaction is spontaneous at (a) and nonspontaneous at (c) Reaction is non-spontaneous at (a) and (b) 1 2 3 4 Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "Ambiguous prompt/options on slide",
+    "solutionText": "Ambiguous prompt/options on slide — Slide asks \"number of statement/s true\" with 4 sentence options where both (2) and (3) are true.",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "35e37a6ea972e63d",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_59",
@@ -46160,18 +46276,20 @@
     ],
     "originalQuestionNumber": "Q59",
     "orderIndex": 59,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q059_p61.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Consider the following reaction approaching equilibrium at 27°C and 1 atm pressure The standard Gibb’s energy change (  r G°) at 27°C is ( – )_________ kJ mol – 1 (Nearest integer). (Given: R = 8.3 J K – 1 mol – 1 and ln10 = 2.3)   3 f 2 b K =10 K =10 A + B C + D Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "6 kJ/mol",
+    "solutionText": "6 kJ/mol — K = 10; -8.3 x 300 x 2.3 = -5.7 kJ -> (-) 6 kJ/mol (nearest integer)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "b5e50cb1397c1f09",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 6,
+    "answerUnit": "kJ/mol"
   },
   {
     "id": "cq_chemical-equilibrium_60",
@@ -46195,12 +46313,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "What should be the active mass in mol L – 1 when 0.745 g KCl is present in 1000 mL solution? 0.5 0.1 2 0.01 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4) 0.01",
+    "solutionText": "(4) 0.01",
+    "verificationStatus": "VERIFIED",
     "contentHash": "1484309e780f9fc7",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_61",
@@ -46218,18 +46338,20 @@
     ],
     "originalQuestionNumber": "Q61",
     "orderIndex": 61,
-    "questionType": "subjective_or_mcq",
+    "questionType": "mcq",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q061_p63.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the given reaction, choose the correct expression of K C from the following: 𝐅𝐞 (𝐚𝐪) 𝟑+ + 𝐒𝐂𝐍 (𝐚𝐪) −  (𝐅𝐞𝐒𝐂𝐍) (𝐚𝐪) 𝟐+ K C = ሾ FeSCN 2+ Fe 3+ SCN − K C = Fe 3+ SCN − FeSCN 2+ K C = FeSCN 2+ Fe 3+ 2 SCN − 2 K C = FeSCN 2+ 2 Fe 3+ SCN − 1 3 2 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1)",
+    "solutionText": "(1) — [FeSCN^2+]/([Fe^3+][SCN-])",
+    "verificationStatus": "VERIFIED",
     "contentHash": "e77a4c250f4beec8",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_62",
@@ -46247,18 +46369,20 @@
     ],
     "originalQuestionNumber": "Q62",
     "orderIndex": 62,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q062_p64.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The following concentrations were observed at 500 K for the formation of NH 3 from N 2 and H 2 . At equilibrium: [N 2 ] = 2 × 10 – 2 M, [H 2 ] = 3 × 10 – 2 M and [NH 3 ] = 1.5 × 10 – 2 M. Equilibrium constant for the reaction is _______. Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "416.7",
+    "solutionText": "416.7 — (1.5e-2)^2 / (2e-2 x (3e-2)^3) = 416.7 (about 417)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "9af06ea1b5bcf41a",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 416.7,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_63",
@@ -46276,18 +46400,20 @@
     ],
     "originalQuestionNumber": "Q63",
     "orderIndex": 63,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q063_p65.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "2SO 2 (g) + O 2 (g)  2SO 3 (g) In an equilibrium mixture, the partial pressures are 𝐏 𝐒𝐎 𝟑 = 𝟒𝟑𝐤𝐏𝐚; 𝐏 𝐎 𝟐 = 𝟓𝟑𝟎 𝐏𝐚 and 𝐏 𝐒𝐎 𝟐 = 𝟒𝟓𝐤𝐏𝐚 . The equilibrium constant 𝐊 𝐩 = _______ × 𝟏𝟎 −𝟐 (Nearest integer) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "172",
+    "solutionText": "172 — In kPa^-1: 43^2 / (45^2 x 0.53) = 1.72 = 172 x 10^-2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "16239edb94aefb4c",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 172,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_64",
@@ -46305,18 +46431,20 @@
     ],
     "originalQuestionNumber": "Q64",
     "orderIndex": 64,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q064_p66.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For reaction: SO 2 (g) + 𝟏 𝟐 O 2 (g)  SO 3 (g) K P = 2 × 10 12 at 27°C and 1 atm pressure. The K C for the same reaction is _______ × 10 13 . (Nearest integer) (Given R = 0.082 L atm K – 1 mol – 1 ) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "1",
+    "solutionText": "1 — Kp(RT)^(1/2) = 9.9e12 ~ 1 x 10^13 at 300 K",
+    "verificationStatus": "VERIFIED",
     "contentHash": "0aec79820c32557c",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 1,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_65",
@@ -46334,18 +46462,20 @@
     ],
     "originalQuestionNumber": "Q65",
     "orderIndex": 65,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q065_p67.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Value of 𝐊 𝐩 for the equilibrium reaction 𝐍 𝟐 𝐎 𝟒(𝐠) ⇌ 𝟐𝐍𝐎 𝟐(𝐠) at 288 K is 47.9. The 𝐊 𝐜 for this reaction at same temperature is______________. (Nearest integer) 𝐑 = 𝟎. 𝟎𝟖𝟑 𝐋 𝐛𝐚𝐫 𝐊 −𝟏 𝐦𝐨𝐥 −𝟏 Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "2",
+    "solutionText": "2 — 47.9 / (0.083 x 288) = 2.00",
+    "verificationStatus": "VERIFIED",
     "contentHash": "12aacde1cf2e3fe6",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 2,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_66",
@@ -46369,12 +46499,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The value of K C is 64 at 800 K for the reaction N 2 (g) + 3H 2 (g)  2NH 3 (g). The value of K C for the following reaction is: NH 3 (g)  𝟏 𝟐 𝐍 𝟐 (𝐠) + 𝟑 𝟐 H 2 (g) 1/64 8 1/4 1/8 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4) 1/8",
+    "solutionText": "(4) 1/8 — (1/64)^(1/2)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "069d9e3f17b53cf1",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_67",
@@ -46398,12 +46530,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "If the equilibrium constant for 𝐀 ⇌ 𝐁 + 𝐂 is 𝐊 𝟏 𝐞𝐪 and that of B + 𝐂 ⇌ 𝐏 is 𝐊 (𝟐) (𝐞𝐪) , the equilibrium constant for 𝐀 ⇌ 𝐏 is: K (1) (eq) K (2) (eq) K (1) (eq) /K (2) (eq) K (1) (eq) + K (2) (eq) K (2) (eq) − K (1) (eq) 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) K1K2",
+    "solutionText": "(2) K1K2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "dbf596eed528fbce",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_68",
@@ -46427,12 +46561,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the following reactions, equilibrium constants are given: S(s) + O 2 (g)  SO 2 (g); K 1 = 10 52 2S(s) + 3O 2 (g)  2SO 3 (g); K 2 = 10 129 The equilibrium constant for the reaction, 2SO 2 (g) + O 2 (g)  2SO 3 (g) is: 10 181 10 154 10 25 10 77 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 10^25",
+    "solutionText": "(3) 10^25 — 10^129 / (10^52)^2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "7e40725f62fc9f85",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_69",
@@ -46456,12 +46592,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The INCORRECT match in the following is:  G° < 0, K < 1  G° = 0, K = 1  G° > 0, K < 1  G° < 0, K > 1 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1)",
+    "solutionText": "(1) — Delta G° < 0 means K > 1.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "f1ae744c083428f0",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_70",
@@ -46486,11 +46624,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "The value of K c = 4.24 at 800K for the reaction, CO(g) + H 2 O (g) → CO 2 (g) + H 2 (g) Calculate equilibrium concentrations of CO 2 , H 2 , CO and H 2 O at 800 K, if only CO and H 2 O are present initially at concentrations of 0.10M each. Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "[CO2] = [H2] = 0.067 M; [CO] = [H2O] = 0.033 M",
+    "solutionText": "[CO2] = [H2] = 0.067 M; [CO] = [H2O] = 0.033 M — x/(0.1 - x) = 2.06",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "0dc5a605313dd781",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_71",
@@ -46514,12 +46654,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "A reaction is A + B ⇌ C + D. Initially we start with equal concentration of A and B. At equilibrium the moles of C is two times of A. What is the equilibrium constant of the reaction? 4 2 1/4 1/2 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) 4",
+    "solutionText": "(1) 4",
+    "verificationStatus": "VERIFIED",
     "contentHash": "a4a633e404df5939",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_72",
@@ -46544,11 +46686,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "3.00 mol of PCl 5 kept in 1L closed reaction vessel was allowed to attain equilibrium at 380K. Calculate composition of the mixture at equilibrium. K c = 1.80 Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "PCl5 1.41 mol; PCl3 = Cl2 = 1.59 mol",
+    "solutionText": "PCl5 1.41 mol; PCl3 = Cl2 = 1.59 mol — x^2/(3 - x) = 1.8",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "5ac0f19bdfe22d2a",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_73",
@@ -46573,11 +46717,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "Reaction between N 2 and O 2 – takes place as follows: 2N 2 (g) + O 2 (g) → 2N 2 O(g). If a mixture of 0.482 mol N 2 and 0.933 mol of O 2 is placed in a 10 L reaction vessel and allowed to form N 2 O at a temperature for which K c = 2.0 × 10 – 37 , determine the composition of equilibrium mixture. Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "[N2O] = 6.6 x 10^-21 M; [N2] = 0.0482 M; [O2] = 0.0933 M",
+    "solutionText": "[N2O] = 6.6 x 10^-21 M; [N2] = 0.0482 M; [O2] = 0.0933 M — N2 and O2 essentially unchanged",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "42efdcee9228080a",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_74",
@@ -46595,18 +46741,20 @@
     ],
     "originalQuestionNumber": "Q74",
     "orderIndex": 74,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q074_p76.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "4.5 moles each of hydrogen and iodine is heated in a sealed ten litre vessel. At equilibrium, 3 moles of HI were found. The equilibrium constant for H 2 (g) + I 2 (g)  2HI(g) is …… . Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "1",
+    "solutionText": "1 — H2 = I2 = 3 mol -> Kc = 3^2 / (3 x 3) = 1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "9f27ee1adf641f1d",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 1,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_75",
@@ -46631,11 +46779,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "The value of K p for the reaction, CO 2 (g) + C(s) → 2CO(g) is 3.0 at 1000 K. If initially PCO 2 = 0.48 bar and PCO = 0 bar and pure graphite is present, calculate the equilibrium partial pressures of CO and CO 2 . Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "p(CO) = 0.665 bar; p(CO2) = 0.148 bar",
+    "solutionText": "p(CO) = 0.665 bar; p(CO2) = 0.148 bar — 4x^2 + 3x - 1.44 = 0",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "de8a8663b24a265b",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_76",
@@ -46659,12 +46809,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "A vessel at 1000 K contains CO 2 with a pressure of 0.5 atm. Some of CO 2 is converted into CO on addition of graphite. If total pressure at equilibrium is 0.8 atm, then K p is: 3 atm 1.8 atm 0.18 atm 0.3 atm 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 1.8 atm",
+    "solutionText": "(2) 1.8 atm — 0.6^2/0.2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "2cb4764d43b151c4",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_77",
@@ -46682,18 +46834,20 @@
     ],
     "originalQuestionNumber": "Q77",
     "orderIndex": 77,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q077_p79.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "At 600 K, 2 mol of NO are mixed with 1 mol of O 2 . 2NO(g) + O 2 (g)  2NO 2 (g) The reaction occurring as above comes to equilibrium under a total pressure of 1 atm. Analysis of the system shows that 0.6 mol of oxygen are present at equilibrium. The equilibrium constant for the reaction is___________. (Nearest integer) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "2",
+    "solutionText": "2 — Kp = 1.93 -> nearest integer 2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "2752667bce1a61ca",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 2,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_78",
@@ -46718,11 +46872,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "Nitric oxide reacts with Br 2 and gives nitrosyl bromide as per reaction given below: 2NO(g) + Br 2 (g) → 2NOBr(g) When 0.087 mol of NO and 0.0437 mol of Br 2 are mixed in a closed container at constant temperature, 0.0518 mol of NOBr is obtained at equilibrium. Calculate equilibrium amount of NO and Br 2 . Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "NO = 0.0352 mol; Br2 = 0.0178 mol",
+    "solutionText": "NO = 0.0352 mol; Br2 = 0.0178 mol",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "f0640dce7a2594a2",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_79",
@@ -46746,12 +46902,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "A mixture of 0.3 mole of H 2 and 0.3 mole of I 2 is allowed to react in a 10 litre evacuated flask at 500 o C. The reaction is H 2 + I 2 ⇌ 2HI, the K is found to be 64. The amount of unreacted I 2 at equilibrium is 0 . 15 mole 0 . 06 mole 0 . 03 mole 0 . 2 mole 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 0.06 mol",
+    "solutionText": "(2) 0.06 mol",
+    "verificationStatus": "VERIFIED",
     "contentHash": "191a1dafeb2032c5",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_80",
@@ -46775,12 +46933,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction, A + B ⇌ C + D, If initially concentration of A and B both are equal but at equilibrium concentration of D is twice then that of A, then, what will be the equilibrium constant of reaction? 4/9 9/4 1/9 4 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4) 4",
+    "solutionText": "(4) 4",
+    "verificationStatus": "VERIFIED",
     "contentHash": "55032125f9cea592",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_81",
@@ -46804,12 +46964,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "In the reaction A + 2B ⇌ 2C, if 2 moles of A, 3 moles of B and 2 moles of C are placed in a 2 L flask and the equilibrium concentration of C is 0.5 mol/L. The equilibrium constant (K C ) for the reaction is 0.073 0.147 0.05 0.026 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 0.05",
+    "solutionText": "(3) 0.05 — A = 1.25, B = 2.0, C = 0.5 M",
+    "verificationStatus": "VERIFIED",
     "contentHash": "47a5146b1a17368e",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_82",
@@ -46833,12 +46995,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "28 g of N 2 and 6 g of H 2 were kept at 400 o C in 1 litre vessel, the equilibrium mixture contained 27.54 g of NH 3 . The approximate value of K C for the reaction, N 2(g) + 3H 2(g) ⇌ 2NH 3(g) can be 75 50 25 100 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) 75",
+    "solutionText": "(1) 75 — 1.62^2/(0.19 x 0.57^3)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "73a4c90f65d68f33",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_83",
@@ -46862,12 +47026,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "In the beginning of the reaction, A ⇌ B, 4 moles of A are taken, out of which 0.8 moles gets dissociated. What is the degree of dissociation of A? 1 0.125 0.2 3 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 0.2",
+    "solutionText": "(2) 0.2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "38e28a4797113025",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_84",
@@ -46891,12 +47057,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "4 mol of PCl 5 are heated at constant temperature in closed container. If degree of dissociation for PCl 5 is 0.5 then calculate total number of moles at equilibrium 4 . 5 6 3 4 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 6",
+    "solutionText": "(2) 6 — 4(1 + 0.5)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "896fe2e4468af4ef",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_85",
@@ -46920,12 +47088,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The dissociation of CO 2 can be expressed as 2CO 2 ⇌ 2CO + O 2 . If 2 moles of CO 2 is taken initially and 40% of the CO 2 is dissociatated completely, then, what is the total number of moles at equilibrium: 2 . 4 2 . 0 1 . 2 5 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) 2.4",
+    "solutionText": "(1) 2.4",
+    "verificationStatus": "VERIFIED",
     "contentHash": "3e1743a571514131",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_86",
@@ -46949,12 +47119,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "At a certain temp. 2HI ⇌ H 2 + I 2 Only 50% HI is dissociated at equilibrium. The equilibrium constant is 0.25 1.0 3.0 0.50 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) 0.25",
+    "solutionText": "(1) 0.25",
+    "verificationStatus": "VERIFIED",
     "contentHash": "6de9aabfcbf14289",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_87",
@@ -46978,12 +47150,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction, N 2 O 3(g) ⇌ NO (g) + NO 2(g) ; total pressure = P, Degree of dissociation = 50%. Then K p would be 3P 2P P 3 P 2 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) P/3",
+    "solutionText": "(3) P/3 — Kp = P/3, shown at option (3) on slide.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "700c8b6a858e4b96",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_88",
@@ -47007,12 +47181,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "The equilibrium constant (K P ) for the decomposition of gaseous H 2 O H 2 O (g) ⇌ H 2(g) + 𝟏 𝟐 O 2(g) is related to degree of dissociation (  ) at a total pressure p, given by: K p = α 3 p Τ 1 2 1 + α 2 + α Τ 1 2 K p = α 3 p Τ 3 2 1 − α 2 + α Τ 1 2 K p = α 3/2 p 2 1 − α 2 + α Τ 1 2 K p = α 3/2 p 1/2 1 − α 2 + α Τ 1 2 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "D",
+    "rawAnswerKey": "(4)",
+    "solutionText": "(4) — alpha^(3/2) p^(1/2) / ((1 - alpha)(2 + alpha)^(1/2))",
+    "verificationStatus": "VERIFIED",
     "contentHash": "ed807971cba69009",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_89",
@@ -47030,18 +47206,20 @@
     ],
     "originalQuestionNumber": "Q89",
     "orderIndex": 89,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q089_p91.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "(i) 𝐗 𝐠  𝐘 𝐠 + 𝐙 𝐠 𝐊 𝐩 𝟏 = 𝟑 (ii) 𝐀 𝐠  𝟐𝐁(𝐠)𝐊 𝐩 𝟐 = 𝟏 If the degree of dissociation and initial concentration of both the reactants 𝐗(𝐠) and 𝐀(𝐠) are equal, then the ratio of the total pressure at equilibrium 𝐩 𝟏 𝐩 𝟐 is equal to 𝐱 ∶ 𝟏 . The value of 𝐱 is__________ (Nearest integer) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "12",
+    "solutionText": "12 — 3 x 4 = 12",
+    "verificationStatus": "VERIFIED",
     "contentHash": "68817fd722bb68d4",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 12,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_90",
@@ -47065,12 +47243,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "At the equilibrium of the reaction, N 2 O 4 (g) ⇌ 2 NO 2 (g), the observed molecular weight of N 2 O 4 is 80 g mol – 1 at 350 K. The percentage of dissociation of N 2 O 4 (g) at 350 K is: 10% 15% 20% 18% 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) 15%",
+    "solutionText": "(2) 15% — 92/80 - 1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "beea53a9ec188256",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_91",
@@ -47094,12 +47274,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "At 250°C and 1 atmospheric pressure, the vapour density of PCl 5 is 57.9. What will be the dissociation of PCl 5 ? 1.00 0.90 0.80 0.65 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "C",
+    "rawAnswerKey": "(3) 0.80",
+    "solutionText": "(3) 0.80 — 104.25/57.9 - 1",
+    "verificationStatus": "VERIFIED",
     "contentHash": "9ec2d2024b79a431",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_92",
@@ -47124,11 +47306,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "Describe the effect of: addition of H 2 addition of CH 3 OH removal of CO removal of CH 3 OH on the equilibrium of the reaction: 2H 2 (g) + CO(g) ⇌ CH 3 OH(g) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "See note",
+    "solutionText": "See note — (a) add H2: forward; (b) add CH3OH: backward; (c) remove CO: backward; (d) remove CH3OH: forward.",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "d9a9e4a68a620acd",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_93",
@@ -47153,11 +47337,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "At 473 K, equilibrium constant K c for decomposition of phosphorus pentachloride, PCl 5 is 8.3 × 10 – 3 . If decomposition is depicted as, PCl 5 (g) ⇌ PCl 3 (g) + Cl 2 (g) ∆ r H = 124.0 kJ mol – 1 Write an expression for K c for the reaction. What is the value of K c for the reverse reaction at the same temperature? What would be the effect on K c if More PCl 5 is added pressure is increased The temperature is increased? Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "See note",
+    "solutionText": "See note — Kc = [PCl3][Cl2]/[PCl5]; reverse Kc = 120.5; no change on adding PCl5 or raising pressure; Kc increases with temperature.",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "70a849d460fa5e9e",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_94",
@@ -47182,11 +47368,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "Dihydrogen gas is obtained from natural gas by partial oxidation with steam as per following endothermic reaction: CH 4 (g) + H 2 O(g) ⇌ CO(g) + 3H 2 (g) Write as expression for K p for the above reaction. How will the values of K p and composition of equilibrium mixture be affected by (i) increasing the pressure (ii) increasing the temperature (iii) using a catalyst? Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "See note",
+    "solutionText": "See note — Kp = p(CO)p(H2)^3/(p(CH4)p(H2O)). (i) Pressure up: shifts backward, Kp same. (ii) Temperature up: shifts forward, Kp increases. (iii) Catalyst: no change.",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "eb1f34a98135aa12",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_95",
@@ -47211,11 +47399,13 @@
     "solutionImageUrls": [],
     "ocrSearchText": "Which of the following reactions will get affected by increasing the pressure? Also, mention whether change will cause the reaction to go into forward or backward direction. COCl 2 (g) ⇌ CO(g) + Cl 2 (g) CH 4 (g) + 2S 2 ⇌ CS 2 (g) + 2H 2 S(g) CO 2 (g) + C(s) ⇌ 2CO(g) 2H 2 (g) +CO(g) ⇌ CH 3 OH(g) CaCO 3 (s) ⇌ CaO(s) + CO 2 (g) 4NH 3 (g) + 5O 2 (g) ⇌ 4NO(g) + 6H 2 O(g) Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
+    "rawAnswerKey": "See note",
+    "solutionText": "See note — (a) backward; (b) none (Delta n = 0); (c) backward; (d) forward; (e) backward; (f) backward.",
     "verificationStatus": "UNVERIFIED",
     "contentHash": "1ef0ef59324eacd1",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_96",
@@ -47239,12 +47429,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For the reaction: A + B + Heat → C + D, if the temperature is increased, then concentration of the products will Increase Decrease Remain same Become zero 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) Increase",
+    "solutionText": "(1) Increase",
+    "verificationStatus": "VERIFIED",
     "contentHash": "1bb4f85721ce6f5d",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_97",
@@ -47268,12 +47460,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Which of the following equilibrium is not shifted by increase in the pressure? H 2 (g) + I 2 (g) ⇌ 2 HI (g) N 2 (g) + 3 H 2 (g) ⇌ 2 NH 3 (g) 2 CO (g) + O 2 (g) ⇌ 2 CO 2 (g) 2 C (g) + O 2 (g) ⇌ 2 CO (g) 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) H2 + I2 to 2HI",
+    "solutionText": "(1) H2 + I2 to 2HI — Delta n = 0",
+    "verificationStatus": "VERIFIED",
     "contentHash": "94fcc96ff62dda13",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_98",
@@ -47291,18 +47485,20 @@
     ],
     "originalQuestionNumber": "Q98",
     "orderIndex": 98,
-    "questionType": "subjective_or_mcq",
+    "questionType": "numerical",
     "imageUrls": [
       "/question-images/cq/chemical-equilibrium/q098_p100.webp"
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Consider the following equation: 2SO 2 (g) + O 2 (g)  2SO 3 (g),  H = – 190 kJ The number of factors which will increase the yield of SO 3 at equilibrium from the following is __________ A. Increasing temperature B. Increasing pressure C. Adding more SO 2 D. Adding more O 2 E. Addition of catalyst Question",
     "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "rawAnswerKey": "3",
+    "solutionText": "3 — Higher pressure, more SO2, more O2 (3 factors)",
+    "verificationStatus": "VERIFIED",
     "contentHash": "02d2dd1e1820e089",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": 3,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_99",
@@ -47326,12 +47522,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "In the following system, PCl 5 (g)  PCl 3 (g) + Cl 2 (g) at equilibrium, upon addition of xenon gas at constant T and P, the concentration of PCl 5 will increase Cl 2 will decrease PCl 5 , PCl 3 and Cl 2 remain constant PCl 3 will increase 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) Cl2 will decrease",
+    "solutionText": "(2) Cl2 will decrease — Volume rises, equilibrium shifts forward, but all concentrations fall.",
+    "verificationStatus": "VERIFIED",
     "contentHash": "c0e57522a75e1ab0",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_100",
@@ -47355,12 +47553,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "Formation of SO 3 takes place according to the reaction 2SO 2 + O 2 ⇌ 2SO 3 ; = – 45.2 kcal Which of the following factors favours the formation of SO 3 ? Increase in temperature Increase in pressure Removal of oxygen Increase in volume 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "B",
+    "rawAnswerKey": "(2) Increase in pressure",
+    "solutionText": "(2) Increase in pressure",
+    "verificationStatus": "VERIFIED",
     "contentHash": "62622ba06172add6",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "cq_chemical-equilibrium_101",
@@ -47384,12 +47584,14 @@
     ],
     "solutionImageUrls": [],
     "ocrSearchText": "For a given exothermic reaction, and are the equilibrium constants at temperature T 1 and T 2 , respectively. Assuming that heat of reaction is constant in temperature range between T 1 and T 2 , it is readily observed that K p > K’ p K p < K’ p K p = K’ p K p = 1 K p ′ 1 2 3 4 Question",
-    "correctOption": null,
-    "rawAnswerKey": null,
-    "solutionText": null,
-    "verificationStatus": "UNVERIFIED",
+    "correctOption": "A",
+    "rawAnswerKey": "(1) Kp > K'p",
+    "solutionText": "(1) Kp > K'p — Taking T1 < T2",
+    "verificationStatus": "VERIFIED",
     "contentHash": "67877d225f35c425",
-    "duplicateGroupId": null
+    "duplicateGroupId": null,
+    "numericAnswer": null,
+    "answerUnit": null
   },
   {
     "id": "dpp_chemical-equilibrium_dpp-of-lec-02_q1",

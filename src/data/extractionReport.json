@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:09:10.835Z",
+  "generatedAt": "2026-12-08T02:19:41.949Z",
   "totalPdfs": 81,
   "totalPages": 1953,
   "pagesProcessed": 1953,
@@ -7,10 +7,10 @@
   "classQuestionCount": 1228,
   "dppQuestionCount": 2106,
   "imagesExtracted": 5110,
-  "answerKeysMatched": 2501,
-  "solutionsMatched": 2082,
+  "answerKeysMatched": 2588,
+  "solutionsMatched": 2183,
   "duplicatesDetected": 23,
-  "questionsRequiringVerification": 833,
+  "questionsRequiringVerification": 746,
   "failedOrIncompletePages": [],
   "byChapter": [
     {
@@ -46,8 +46,8 @@
       "classQuestions": 101,
       "dppSheets": 4,
       "dppQuestions": 135,
-      "verifiedKeys": 135,
-      "unverifiedKeys": 101
+      "verifiedKeys": 222,
+      "unverifiedKeys": 14
     },
     {
       "chapterId": "pc-ionic-equilibrium",
