@@ -1,0 +1,48 @@
+[
+  {
+    "id": "mock-aiats-prime-08",
+    "title": "AIATS Prime Unit Test 08",
+    "subtitle": "AIATS Prime for NEET-2027 (XII Passed) · Unit Test-08",
+    "examDate": "2026-11-15",
+    "code": "Code-E",
+    "sourcePdfName": "AIATSPrime_Unit_Test_--_08___15-11-26___a3d46a05.pdf",
+    "maxMarks": 720,
+    "durationMinutes": 180,
+    "questionCount": 180,
+    "verifiedCount": 0,
+    "sections": [
+      {
+        "subject": "Physics",
+        "topics": "Moving Charges & Magnetism, Magnetism and Matter",
+        "questionStart": 1,
+        "questionEnd": 45,
+        "questionCount": 45,
+        "verifiedCount": 0
+      },
+      {
+        "subject": "Chemistry",
+        "topics": "Amines (Organic Compound containing Nitrogen), The d & f-Block Elements",
+        "questionStart": 46,
+        "questionEnd": 90,
+        "questionCount": 45,
+        "verifiedCount": 0
+      },
+      {
+        "subject": "Botany",
+        "topics": "Microbes in Human Welfare, Organisms and Populations",
+        "questionStart": 91,
+        "questionEnd": 135,
+        "questionCount": 45,
+        "verifiedCount": 0
+      },
+      {
+        "subject": "Zoology",
+        "topics": "Human Health & Disease, Evolution",
+        "questionStart": 136,
+        "questionEnd": 180,
+        "questionCount": 45,
+        "verifiedCount": 0
+      }
+    ]
+  }
+]

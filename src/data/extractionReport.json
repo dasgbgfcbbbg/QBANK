@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-08T02:19:41.949Z",
-  "totalPdfs": 81,
-  "totalPages": 1953,
-  "pagesProcessed": 1953,
-  "totalQuestions": 3334,
+  "generatedAt": "2026-12-08T02:51:51.370Z",
+  "totalPdfs": 82,
+  "totalPages": 1972,
+  "pagesProcessed": 1972,
+  "totalQuestions": 3514,
   "classQuestionCount": 1228,
   "dppQuestionCount": 2106,
-  "imagesExtracted": 5110,
+  "imagesExtracted": 5290,
   "answerKeysMatched": 2588,
   "solutionsMatched": 2183,
   "duplicatesDetected": 23,
-  "questionsRequiringVerification": 746,
+  "questionsRequiringVerification": 926,
   "failedOrIncompletePages": [],
   "byChapter": [
     {
@@ -94,5 +94,6 @@
       "verifiedKeys": 163,
       "unverifiedKeys": 85
     }
-  ]
+  ],
+  "mockQuestionCount": 180
 }

@@ -1,6 +1,6 @@
 export type SubjectName = 'Physics' | 'Chemistry' | 'Botany' | 'Zoology';
 export type ChemistryBranch = 'Physical Chemistry' | 'Organic Chemistry' | 'Inorganic Chemistry';
-export type SourceKind = 'class_question' | 'dpp';
+export type SourceKind = 'class_question' | 'dpp' | 'mock_test';
 export type VerificationStatus = 'VERIFIED' | 'UNVERIFIED';
 export type OptionLetter = 'A' | 'B' | 'C' | 'D';
 
@@ -41,6 +41,29 @@ export interface ChapterMeta {
   dpps: DppSummary[];
 }
 
+export interface MockTestSectionMeta {
+  subject: SubjectName;
+  topics: string;
+  questionStart: number;
+  questionEnd: number;
+  questionCount: number;
+  verifiedCount: number;
+}
+
+export interface MockTestMeta {
+  id: string;
+  title: string;
+  subtitle: string;
+  examDate: string;
+  code: string;
+  sourcePdfName: string;
+  maxMarks: number;
+  durationMinutes: number;
+  questionCount: number;
+  verifiedCount: number;
+  sections: MockTestSectionMeta[];
+}
+
 export interface QuestionRecord {
   id: string;
   subject: SubjectName;
@@ -51,6 +74,9 @@ export interface QuestionRecord {
   dppId: string | null;
   dppTitle: string | null;
   dppOrder?: number;
+  mockTestId?: string | null;
+  mockTestTitle?: string | null;
+  sectionTopics?: string | null;
   topic: string | null;
   sourcePdfName: string;
   sourcePageNumbers: number[];
@@ -87,6 +113,7 @@ export interface ExtractionReport {
   totalQuestions: number;
   classQuestionCount: number;
   dppQuestionCount: number;
+  mockQuestionCount?: number;
   imagesExtracted: number;
   answerKeysMatched: number;
   solutionsMatched: number;
@@ -118,11 +145,12 @@ export interface MarkingScheme {
 export interface TestConfig {
   id: string;
   title: string;
-  mode: 'full_syllabus' | 'part_syllabus' | 'chapter' | 'class_questions' | 'dpp' | 'custom';
+  mode: 'full_syllabus' | 'part_syllabus' | 'chapter' | 'class_questions' | 'dpp' | 'mock_test' | 'custom';
   subjects: SubjectName[];
   chapterIds: string[];
-  sourceFilter: 'class_question' | 'dpp' | 'combined';
+  sourceFilter: 'class_question' | 'dpp' | 'mock_test' | 'combined';
   dppId?: string | null;
+  mockTestId?: string | null;
   questionCount: number;
   durationMinutes: number;
   markingScheme: MarkingScheme;

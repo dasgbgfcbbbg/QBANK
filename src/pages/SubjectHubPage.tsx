@@ -14,6 +14,7 @@ import {
 import type {
   ChapterMeta,
   ChemistryBranch,
+  MockTestMeta,
   NavPage,
   QuestionRecord,
   SubjectName,
@@ -22,24 +23,34 @@ import type {
 interface SubjectHubPageProps {
   subject: SubjectName;
   chapters: ChapterMeta[];
+  mockTests: MockTestMeta[];
   questions: QuestionRecord[];
   onStartPractice: (filter: {
     chapterId: string;
-    sourceKind?: 'class_question' | 'dpp' | 'all';
+    sourceKind?: 'class_question' | 'dpp' | 'mock_test' | 'all';
     dppId?: string | null;
     onlyIncorrect?: boolean;
     onlyBookmarked?: boolean;
   }) => void;
   onStartChapterTest: (chapterId: string, sourceKind: 'dpp' | 'class_question') => void;
+  onStartMockPractice: (
+    mockTestId: string,
+    subject: SubjectName,
+    extra?: { onlyIncorrect?: boolean; onlyBookmarked?: boolean }
+  ) => void;
+  onStartMockSectionTest: (mockTestId: string, subject: SubjectName) => void;
   onNavigate: (page: NavPage) => void;
 }
 
 export const SubjectHubPage: React.FC<SubjectHubPageProps> = ({
   subject,
   chapters,
+  mockTests,
   questions,
   onStartPractice,
   onStartChapterTest,
+  onStartMockPractice,
+  onStartMockSectionTest,
   onNavigate,
 }) => {
   const [activeChemBranch, setActiveChemBranch] = useState<ChemistryBranch>('Physical Chemistry');
@@ -54,6 +65,23 @@ export const SubjectHubPage: React.FC<SubjectHubPageProps> = ({
     }
     return true;
   });
+
+  const subjectMockSections = mockTests
+    .map((mt) => {
+      const sec = mt.sections.find((s) => s.subject === subject);
+      if (!sec) return null;
+      const secQuestions = questions.filter(
+        (q) => q.sourceKind === 'mock_test' && q.mockTestId === mt.id && q.subject === subject
+      );
+      return {
+        mockTest: mt,
+        section: sec,
+        verifiedCount: secQuestions.filter((q) => q.verificationStatus === 'VERIFIED').length,
+        incorrectCount: secQuestions.filter((q) => q.lastResult === 'incorrect').length,
+        bookmarkedCount: secQuestions.filter((q) => q.bookmarked).length,
+      };
+    })
+    .filter((x): x is NonNullable<typeof x> => Boolean(x));
 
   const branches: ChemistryBranch[] = [
     'Physical Chemistry',
@@ -112,17 +140,103 @@ export const SubjectHubPage: React.FC<SubjectHubPageProps> = ({
         </div>
       )}
 
+      {/* Integrated Mock Test Sections for this Subject */}
+      {subjectMockSections.length > 0 && (
+        <div className="space-y-3">
+          <div className="flex items-center justify-between">
+            <h3 className="font-display text-sm font-semibold text-[#F4F5FA]">
+              Integrated Mock Test Sections ({subject})
+            </h3>
+            <span className="text-xs text-[#9299AA]">
+              Kept separate from chapter-wise Class Questions & DPPs
+            </span>
+          </div>
+          {subjectMockSections.map(
+            ({ mockTest: mt, section: sec, verifiedCount, incorrectCount, bookmarkedCount }) => (
+              <div
+                key={`${mt.id}_${sec.subject}`}
+                className="rounded-xl border border-[#8B7CFF]/30 bg-[#131722] p-5 space-y-4"
+              >
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2 text-xs text-[#9299AA]">
+                      <span className="text-[#8B7CFF] font-semibold">{mt.title}</span>
+                      <span aria-hidden="true">·</span>
+                      <span className="font-mono-num">
+                        Q{sec.questionStart}–Q{sec.questionEnd} ({sec.questionCount} Qs)
+                      </span>
+                      <span aria-hidden="true">·</span>
+                      <span>{mt.examDate}</span>
+                      <span aria-hidden="true">·</span>
+                      <span className={verifiedCount > 0 ? 'text-[#35C98A]' : 'text-[#F5B94C]'}>
+                        {verifiedCount > 0
+                          ? `${verifiedCount} verified keys`
+                          : '0 verified (Unscored Practice)'}
+                      </span>
+                    </div>
+                    <h4 className="mt-1 font-display text-base font-semibold text-[#F4F5FA]">
+                      {sec.topics}
+                    </h4>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => onStartMockPractice(mt.id, subject)}
+                    className="flex items-center gap-1.5 rounded-lg bg-[#8B7CFF] px-3.5 py-2 text-xs font-semibold text-[#0B0D12] hover:bg-[#9D90FF] cursor-pointer"
+                  >
+                    <Play className="h-3.5 w-3.5" />
+                    Practice Section ({sec.questionCount})
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => onStartMockSectionTest(mt.id, subject)}
+                    className="flex items-center gap-1.5 rounded-lg border border-[#42B8F5]/30 bg-[#42B8F5]/10 px-3.5 py-2 text-xs font-medium text-[#42B8F5] hover:bg-[#42B8F5]/20 cursor-pointer"
+                  >
+                    <MonitorCheck className="h-3.5 w-3.5" />
+                    {sec.questionCount}Q Section CBT
+                  </button>
+
+                  <button
+                    type="button"
+                    disabled={incorrectCount === 0}
+                    onClick={() => onStartMockPractice(mt.id, subject, { onlyIncorrect: true })}
+                    className="flex items-center gap-1.5 rounded-lg border border-white/[0.08] bg-[#191F2D] px-3 py-2 text-xs font-medium text-[#F16C78] hover:bg-[#232B3E] disabled:opacity-40 cursor-pointer"
+                  >
+                    <AlertOctagon className="h-3.5 w-3.5" />
+                    Incorrect ({incorrectCount})
+                  </button>
+
+                  <button
+                    type="button"
+                    disabled={bookmarkedCount === 0}
+                    onClick={() => onStartMockPractice(mt.id, subject, { onlyBookmarked: true })}
+                    className="flex items-center gap-1.5 rounded-lg border border-white/[0.08] bg-[#191F2D] px-3 py-2 text-xs font-medium text-[#F5B94C] hover:bg-[#232B3E] disabled:opacity-40 cursor-pointer"
+                  >
+                    <Bookmark className="h-3.5 w-3.5" />
+                    Bookmarked ({bookmarkedCount})
+                  </button>
+                </div>
+              </div>
+            )
+          )}
+        </div>
+      )}
+
       {/* Chapter List or Honest Empty State */}
       {visibleChapters.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-white/[0.12] bg-[#131722] p-10 text-center max-w-2xl mx-auto">
-          <FolderOpen className="h-8 w-8 text-[#9299AA] mx-auto" />
+        <div className="rounded-xl border border-dashed border-white/[0.12] bg-[#131722] p-8 text-center max-w-2xl mx-auto">
+          <FolderOpen className="h-7 w-7 text-[#9299AA] mx-auto" />
           <h3 className="mt-3 font-display text-base font-semibold text-[#F4F5FA]">
-            No chapters integrated for {subject === 'Chemistry' ? activeChemBranch : subject} yet
+            No chapter-wise Class Questions or DPPs integrated for{' '}
+            {subject === 'Chemistry' ? activeChemBranch : subject} yet
           </h3>
           <p className="mt-1.5 text-sm text-[#9299AA]">
             Only chapters extracted from real supplied PDFs appear here—no placeholder or sample questions are generated.
             {subject === 'Physics' &&
-              ' You can still run timed numerical drills in the Physics Calculation Practice Lab.'}
+              ' You can still practice the integrated mock section above or run timed numerical drills in the Physics Calculation Practice Lab.'}
           </p>
           {subject === 'Physics' && (
             <button

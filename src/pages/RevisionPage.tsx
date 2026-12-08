@@ -13,6 +13,7 @@ import type {
   ChapterMeta,
   ChapterRevisionEntry,
   QuestionRecord,
+  SubjectName,
 } from '../types/domain';
 import { QuestionImageViewer } from '../components/QuestionImageViewer';
 
@@ -25,7 +26,12 @@ interface RevisionPageProps {
   onToggleDifficult: (q: QuestionRecord) => Promise<void>;
   onOpenInPractice: (
     questionId: string,
-    filter: { chapterId: string; sourceKind: 'class_question' | 'dpp' | 'all' }
+    filter: {
+      chapterId: string;
+      sourceKind: QuestionRecord['sourceKind'] | 'all';
+      mockTestId?: string | null;
+      subjectFilter?: SubjectName | null;
+    }
   ) => void;
 }
 
@@ -61,7 +67,7 @@ export const RevisionPage: React.FC<RevisionPageProps> = ({
       .filter((q) => (q.attemptCount ?? 0) > 0)
       .filter((q) => {
         if (!qLower) return true;
-        return `${q.chapterTitle} ${q.dppTitle ?? ''} ${q.originalQuestionNumber} ${q.ocrSearchText}`
+        return `${q.chapterTitle} ${q.dppTitle ?? ''} ${q.mockTestTitle ?? ''} ${q.originalQuestionNumber} ${q.ocrSearchText}`
           .toLowerCase()
           .includes(qLower);
       })
@@ -237,7 +243,11 @@ export const RevisionPage: React.FC<RevisionPageProps> = ({
                         {q.originalQuestionNumber}
                       </span>{' '}
                       · {q.chapterTitle} ·{' '}
-                      {q.sourceKind === 'dpp' ? q.dppTitle : 'Class Questions'}
+                      {q.sourceKind === 'dpp'
+                        ? q.dppTitle
+                        : q.sourceKind === 'mock_test'
+                        ? q.mockTestTitle ?? 'Mock Test'
+                        : 'Class Questions'}
                     </div>
                     {q.lastResult && (
                       <span
@@ -281,6 +291,8 @@ export const RevisionPage: React.FC<RevisionPageProps> = ({
                         onOpenInPractice(q.id, {
                           chapterId: q.chapterId,
                           sourceKind: q.sourceKind,
+                          mockTestId: q.mockTestId ?? null,
+                          subjectFilter: q.sourceKind === 'mock_test' ? q.subject : null,
                         })
                       }
                       className="flex items-center gap-1 rounded-md bg-[#8B7CFF] px-3 py-1.5 text-xs font-semibold text-[#0B0D12] cursor-pointer"

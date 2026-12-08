@@ -25,7 +25,15 @@ interface QuestionBankPageProps {
   onToggleBookmark: (q: QuestionRecord) => Promise<void>;
   onToggleDifficult: (q: QuestionRecord) => Promise<void>;
   onSaveManualVerify: (questionId: string, payload: ManualVerifyPayload) => Promise<void>;
-  onOpenInPractice: (questionId: string, listFilter: { chapterId: string; sourceKind: 'class_question' | 'dpp' | 'all' }) => void;
+  onOpenInPractice: (
+    questionId: string,
+    listFilter: {
+      chapterId: string;
+      sourceKind: QuestionRecord['sourceKind'] | 'all';
+      mockTestId?: string | null;
+      subjectFilter?: SubjectName | null;
+    }
+  ) => void;
 }
 
 const PAGE_SIZE = 12;
@@ -41,7 +49,9 @@ export const QuestionBankPage: React.FC<QuestionBankPageProps> = ({
   const [search, setSearch] = useState('');
   const [subjectFilter, setSubjectFilter] = useState<'ALL' | SubjectName>('ALL');
   const [chapterFilter, setChapterFilter] = useState<string>('ALL');
-  const [sourceFilter, setSourceFilter] = useState<'ALL' | 'class_question' | 'dpp'>('ALL');
+  const [sourceFilter, setSourceFilter] = useState<
+    'ALL' | 'class_question' | 'dpp' | 'mock_test'
+  >('ALL');
   const [dppFilter, setDppFilter] = useState<string>('ALL');
   const [verifyFilter, setVerifyFilter] = useState<'ALL' | 'VERIFIED' | 'UNVERIFIED'>('ALL');
   const [flagFilter, setFlagFilter] = useState<'ALL' | 'BOOKMARKED' | 'DIFFICULT' | 'INCORRECT'>('ALL');
@@ -71,7 +81,7 @@ export const QuestionBankPage: React.FC<QuestionBankPageProps> = ({
       if (flagFilter === 'DIFFICULT' && !q.flaggedDifficult) return false;
       if (flagFilter === 'INCORRECT' && q.lastResult !== 'incorrect') return false;
       if (qLower) {
-        const hay = `${q.chapterTitle} ${q.dppTitle ?? ''} ${q.originalQuestionNumber} ${q.sourcePdfName} ${q.ocrSearchText}`.toLowerCase();
+        const hay = `${q.chapterTitle} ${q.dppTitle ?? ''} ${q.mockTestTitle ?? ''} ${q.sectionTopics ?? ''} ${q.originalQuestionNumber} ${q.sourcePdfName} ${q.ocrSearchText}`.toLowerCase();
         if (!hay.includes(qLower)) return false;
       }
       return true;
@@ -164,7 +174,9 @@ export const QuestionBankPage: React.FC<QuestionBankPageProps> = ({
             <select
               value={sourceFilter}
               onChange={(e) => {
-                setSourceFilter(e.target.value as 'ALL' | 'class_question' | 'dpp');
+                setSourceFilter(
+                  e.target.value as 'ALL' | 'class_question' | 'dpp' | 'mock_test'
+                );
                 setDppFilter('ALL');
                 setPage(1);
               }}
@@ -173,6 +185,7 @@ export const QuestionBankPage: React.FC<QuestionBankPageProps> = ({
               <option value="ALL">All Sources</option>
               <option value="class_question">Class Questions</option>
               <option value="dpp">DPP Sheets</option>
+              <option value="mock_test">Mock Tests</option>
             </select>
           </div>
         </div>
@@ -269,7 +282,11 @@ export const QuestionBankPage: React.FC<QuestionBankPageProps> = ({
                       <span className="truncate">{q.chapterTitle}</span>
                       <span aria-hidden="true">·</span>
                       <span className={q.sourceKind === 'dpp' ? 'text-[#42B8F5]' : 'text-[#8B7CFF]'}>
-                        {q.sourceKind === 'class_question' ? 'Class Questions' : q.dppTitle}
+                        {q.sourceKind === 'class_question'
+                          ? 'Class Questions'
+                          : q.sourceKind === 'mock_test'
+                          ? q.mockTestTitle ?? 'Mock Test'
+                          : q.dppTitle}
                       </span>
                       <span aria-hidden="true">·</span>
                       <span className="font-mono-num">P.{q.sourcePageNumbers.join(',')}</span>
@@ -350,6 +367,8 @@ export const QuestionBankPage: React.FC<QuestionBankPageProps> = ({
                         onOpenInPractice(q.id, {
                           chapterId: q.chapterId,
                           sourceKind: q.sourceKind,
+                          mockTestId: q.mockTestId ?? null,
+                          subjectFilter: q.sourceKind === 'mock_test' ? q.subject : null,
                         })
                       }
                       className="flex items-center gap-1 rounded-md bg-[#8B7CFF] px-3 py-1.5 text-xs font-semibold text-[#0B0D12] hover:bg-[#9D90FF] cursor-pointer"

@@ -198,7 +198,12 @@ export const TestReviewPanel: React.FC<TestReviewPanelProps> = ({
                 <span>{q.chapterTitle}</span>
                 <span aria-hidden="true">·</span>
                 <span>
-                  {q.sourceKind === 'dpp' ? q.dppTitle : 'Class Questions'} ({q.originalQuestionNumber})
+                  {q.sourceKind === 'dpp'
+                    ? q.dppTitle
+                    : q.sourceKind === 'mock_test'
+                    ? q.mockTestTitle ?? 'Mock Test'
+                    : 'Class Questions'}{' '}
+                  ({q.originalQuestionNumber})
                 </span>
                 <span aria-hidden="true">·</span>
                 <span className="inline-flex items-center gap-1 font-mono-num">

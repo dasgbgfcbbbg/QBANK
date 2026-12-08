@@ -74,7 +74,7 @@ interface NeetPrepSchema extends DBSchema {
 
 const DB_NAME = 'neet2027_prep_db';
 const DB_VERSION = 1;
-const BUNDLE_SEED_VERSION = '2027.4.0';
+const BUNDLE_SEED_VERSION = '2027.5.0';
 
 let dbPromise: Promise<IDBPDatabase<NeetPrepSchema>> | null = null;
 
@@ -203,9 +203,17 @@ export async function loadAllWorkspaceData(): Promise<{
   const questions = rawQuestions.map((q) => mergeQuestionWithUserState(q, stateMap.get(q.id)));
 
   chapters.sort((a, b) => a.order - b.order);
+  const sourceRank = (s: QuestionRecord['sourceKind']) =>
+    s === 'class_question' ? 0 : s === 'dpp' ? 1 : 2;
   questions.sort((a, b) => {
+    if (a.sourceKind !== b.sourceKind) return sourceRank(a.sourceKind) - sourceRank(b.sourceKind);
+    if (a.sourceKind === 'mock_test') {
+      if ((a.mockTestId ?? '') !== (b.mockTestId ?? '')) {
+        return (a.mockTestId ?? '').localeCompare(b.mockTestId ?? '');
+      }
+      return a.orderIndex - b.orderIndex;
+    }
     if (a.chapterId !== b.chapterId) return a.chapterId.localeCompare(b.chapterId);
-    if (a.sourceKind !== b.sourceKind) return a.sourceKind === 'class_question' ? -1 : 1;
     if ((a.dppOrder ?? 0) !== (b.dppOrder ?? 0)) return (a.dppOrder ?? 0) - (b.dppOrder ?? 0);
     return a.orderIndex - b.orderIndex;
   });
@@ -338,7 +346,8 @@ export async function verifyDatabaseIntegrity(): Promise<{
   let unverifiedQuestions = 0;
 
   for (const q of questions) {
-    if (!chapterIds.has(q.chapterId)) orphanQuestions++;
+    if (q.sourceKind !== 'mock_test' && !chapterIds.has(q.chapterId)) orphanQuestions++;
+    if (q.sourceKind === 'mock_test' && !q.mockTestId) orphanQuestions++;
     if (!q.imageUrls || q.imageUrls.length === 0) missingImageQuestions++;
     const st = states.find((s) => s.questionId === q.id);
     const merged = mergeQuestionWithUserState(q, st);

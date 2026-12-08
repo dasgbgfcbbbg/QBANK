@@ -351,14 +351,17 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
 
   submitFinalRef.current = submitFinal;
 
-  // Section tabs grouped by chapter or source
+  // Section tabs grouped by subject (for mock tests) or chapter/source
   const sections = useMemo(() => {
     const map = new Map<string, { label: string; firstIndex: number; count: number }>();
     questions.forEach((q, idx) => {
-      const key = `${q.chapterId}_${q.sourceKind}`;
+      const isMock = q.sourceKind === 'mock_test';
+      const key = isMock ? `mock_${q.subject}` : `${q.chapterId}_${q.sourceKind}`;
       if (!map.has(key)) {
         map.set(key, {
-          label: `${q.chapterTitle.split(' ')[0]} · ${q.sourceKind === 'dpp' ? 'DPP' : 'Class'}`,
+          label: isMock
+            ? q.subject
+            : `${q.chapterTitle.split(' ')[0]} · ${q.sourceKind === 'dpp' ? 'DPP' : 'Class'}`,
           firstIndex: idx,
           count: 0,
         });
@@ -494,7 +497,12 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                 <span>{currentQ.chapterTitle}</span>
                 <span aria-hidden="true">·</span>
                 <span>
-                  {currentQ.sourceKind === 'dpp' ? currentQ.dppTitle : 'Class Questions'} ({currentQ.originalQuestionNumber})
+                  {currentQ.sourceKind === 'dpp'
+                    ? currentQ.dppTitle
+                    : currentQ.sourceKind === 'mock_test'
+                    ? currentQ.mockTestTitle ?? 'Mock Test'
+                    : 'Class Questions'}{' '}
+                  ({currentQ.originalQuestionNumber})
                 </span>
               </div>
               {currentQ.verificationStatus === 'UNVERIFIED' && (

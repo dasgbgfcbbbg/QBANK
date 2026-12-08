@@ -1,8 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { Play, AlertTriangle, CheckCircle2, Sliders } from 'lucide-react';
+import { Play, AlertTriangle, CheckCircle2, Sliders, FileText } from 'lucide-react';
 import type {
   ChapterMeta,
   MarkingScheme,
+  MockTestMeta,
   QuestionRecord,
   SubjectName,
   TestConfig,
@@ -10,13 +11,17 @@ import type {
 
 interface CbtTestsPageProps {
   chapters: ChapterMeta[];
+  mockTests: MockTestMeta[];
   questions: QuestionRecord[];
   defaultMarkingScheme: MarkingScheme;
   onLaunchTest: (config: TestConfig, selectedQuestions: QuestionRecord[]) => void;
 }
 
+const ALL_SUBJECTS: SubjectName[] = ['Physics', 'Chemistry', 'Botany', 'Zoology'];
+
 export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
   chapters,
+  mockTests,
   questions,
   defaultMarkingScheme,
   onLaunchTest,
@@ -27,8 +32,11 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
   const [selectedChapterIds, setSelectedChapterIds] = useState<string[]>(
     chapters[0] ? [chapters[0].id] : []
   );
-  const [sourceFilter, setSourceFilter] = useState<'dpp' | 'class_question' | 'combined'>('dpp');
+  const [sourceFilter, setSourceFilter] = useState<
+    'dpp' | 'class_question' | 'mock_test' | 'combined'
+  >('dpp');
   const [selectedDppId, setSelectedDppId] = useState<string>('');
+  const [selectedMockTestId, setSelectedMockTestId] = useState<string>(mockTests[0]?.id ?? '');
   const [questionCount, setQuestionCount] = useState(25);
   const [durationMinutes, setDurationMinutes] = useState(30);
   const [allowUnverifiedPractice, setAllowUnverifiedPractice] = useState(false);
@@ -37,12 +45,24 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
 
   const handleModeChange = (nextMode: TestConfig['mode']) => {
     setMode(nextMode);
-    if (nextMode === 'full_syllabus') {
+    if (nextMode === 'mock_test') {
+      const mt = mockTests[0];
+      setTitle(mt ? mt.title : 'Full-Length Mock Test');
+      setSelectedSubjects([...ALL_SUBJECTS]);
+      setSelectedChapterIds([]);
+      setSourceFilter('mock_test');
+      setSelectedDppId('');
+      setSelectedMockTestId(mt?.id ?? '');
+      setQuestionCount(mt?.questionCount ?? 180);
+      setDurationMinutes(mt?.durationMinutes ?? 180);
+      setAllowUnverifiedPractice(true);
+    } else if (nextMode === 'full_syllabus') {
       setTitle('Full Syllabus Mock Test');
-      setSelectedSubjects(['Physics', 'Chemistry', 'Botany', 'Zoology']);
+      setSelectedSubjects([...ALL_SUBJECTS]);
       setSelectedChapterIds(chapters.map((c) => c.id));
       setSourceFilter('dpp');
       setSelectedDppId('');
+      setSelectedMockTestId('');
       setQuestionCount(90);
       setDurationMinutes(90);
       setAllowUnverifiedPractice(false);
@@ -53,6 +73,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
       setSelectedChapterIds(firstThree);
       setSourceFilter('dpp');
       setSelectedDppId('');
+      setSelectedMockTestId('');
       setQuestionCount(45);
       setDurationMinutes(45);
       setAllowUnverifiedPractice(false);
@@ -63,6 +84,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
       setSelectedChapterIds(ch ? [ch.id] : []);
       setSourceFilter('dpp');
       setSelectedDppId('');
+      setSelectedMockTestId('');
       setQuestionCount(25);
       setDurationMinutes(30);
       setAllowUnverifiedPractice(false);
@@ -73,6 +95,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
       setSelectedChapterIds(ch ? [ch.id] : []);
       setSourceFilter('class_question');
       setSelectedDppId('');
+      setSelectedMockTestId('');
       setQuestionCount(25);
       setDurationMinutes(30);
       setAllowUnverifiedPractice(true);
@@ -83,6 +106,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
       setSelectedChapterIds(ch ? [ch.id] : []);
       setSourceFilter('dpp');
       setSelectedDppId(ch?.dpps[0]?.id ?? '');
+      setSelectedMockTestId('');
       setQuestionCount(25);
       setDurationMinutes(30);
       setAllowUnverifiedPractice(false);
@@ -98,6 +122,12 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
     );
   };
 
+  const toggleSubject = (sub: SubjectName) => {
+    setSelectedSubjects((prev) =>
+      prev.includes(sub) ? prev.filter((x) => x !== sub) : [...prev, sub]
+    );
+  };
+
   const singleSelectedChapter =
     selectedChapterIds.length === 1
       ? chapters.find((c) => c.id === selectedChapterIds[0]) ?? null
@@ -105,6 +135,13 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
 
   const matchingPool = useMemo(() => {
     return questions.filter((q) => {
+      if (sourceFilter === 'mock_test') {
+        if (q.sourceKind !== 'mock_test') return false;
+        if (selectedMockTestId && q.mockTestId !== selectedMockTestId) return false;
+        if (selectedSubjects.length > 0 && !selectedSubjects.includes(q.subject)) return false;
+        if (!allowUnverifiedPractice && q.verificationStatus !== 'VERIFIED') return false;
+        return true;
+      }
       if (selectedSubjects.length > 0 && !selectedSubjects.includes(q.subject)) return false;
       if (selectedChapterIds.length > 0 && !selectedChapterIds.includes(q.chapterId)) return false;
       if (sourceFilter !== 'combined' && q.sourceKind !== sourceFilter) return false;
@@ -118,6 +155,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
     selectedChapterIds,
     sourceFilter,
     selectedDppId,
+    selectedMockTestId,
     allowUnverifiedPractice,
   ]);
 
@@ -138,15 +176,45 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
       title: title.trim() || 'NEET CBT Test',
       mode,
       subjects: selectedSubjects,
-      chapterIds: selectedChapterIds,
+      chapterIds: sourceFilter === 'mock_test' ? [] : selectedChapterIds,
       sourceFilter,
       dppId: selectedDppId || null,
+      mockTestId: sourceFilter === 'mock_test' ? selectedMockTestId || null : null,
       questionCount: chosen.length,
       durationMinutes: Math.max(1, durationMinutes),
       markingScheme,
       allowUnverifiedPractice,
     };
     onLaunchTest(config, chosen);
+  };
+
+  const launchMockPreset = (mt: MockTestMeta, subject?: SubjectName) => {
+    const pool = questions
+      .filter(
+        (q) =>
+          q.sourceKind === 'mock_test' &&
+          q.mockTestId === mt.id &&
+          (!subject || q.subject === subject)
+      )
+      .sort((a, b) => a.orderIndex - b.orderIndex);
+    if (pool.length === 0) return;
+    const durationMins = subject
+      ? Math.max(15, Math.round((mt.durationMinutes * pool.length) / Math.max(1, mt.questionCount)))
+      : mt.durationMinutes;
+    const config: TestConfig = {
+      id: `cfg_mock_${Date.now()}`,
+      title: subject ? `${mt.title} — ${subject}` : mt.title,
+      mode: 'mock_test',
+      subjects: subject ? [subject] : mt.sections.map((s) => s.subject),
+      chapterIds: [],
+      sourceFilter: 'mock_test',
+      mockTestId: mt.id,
+      questionCount: pool.length,
+      durationMinutes: durationMins,
+      markingScheme: defaultMarkingScheme,
+      allowUnverifiedPractice: true,
+    };
+    onLaunchTest(config, pool);
   };
 
   return (
@@ -156,17 +224,117 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
           CBT Test Generator & Exam Engine
         </h2>
         <p className="mt-1 text-sm text-[#9299AA]">
-          Generate strict-filter CBT tests using verified original PDF questions. Class Questions and DPPs remain separated unless Combined is selected.
+          Launch integrated full-length NEET mock papers or generate custom CBT tests from Class Questions and DPPs.
         </p>
       </div>
 
+      {/* Integrated Full-Length & Sectional Mock Tests */}
+      {mockTests.length > 0 && (
+        <div className="rounded-xl border border-[#8B7CFF]/30 bg-[#131722] p-5 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5">
+              <FileText className="h-5 w-5 text-[#8B7CFF]" />
+              <div>
+                <h3 className="font-display text-base font-semibold text-[#F4F5FA]">
+                  Integrated Full-Length & Sectional Mock Tests
+                </h3>
+                <p className="text-xs text-[#9299AA]">
+                  Exact original scanned paper layout with NTA 5-state palette and live timer.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            {mockTests.map((mt) => {
+              const mtQuestions = questions.filter(
+                (q) => q.sourceKind === 'mock_test' && q.mockTestId === mt.id
+              );
+              const liveVerified = mtQuestions.filter(
+                (q) => q.verificationStatus === 'VERIFIED'
+              ).length;
+
+              return (
+                <div
+                  key={mt.id}
+                  className="rounded-xl border border-white/[0.08] bg-[#0B0D12] p-4 space-y-4"
+                >
+                  <div className="flex flex-wrap items-start justify-between gap-4">
+                    <div className="space-y-1">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h4 className="font-display text-base font-bold text-[#F4F5FA]">
+                          {mt.title}
+                        </h4>
+                        <span className="rounded-md border border-white/[0.1] bg-[#191F2D] px-2 py-0.5 font-mono-num text-[11px] text-[#42B8F5]">
+                          {mt.code}
+                        </span>
+                        {liveVerified === 0 ? (
+                          <span className="inline-flex items-center gap-1 rounded-md border border-[#F5B94C]/30 bg-[#F5B94C]/10 px-2 py-0.5 text-[11px] font-medium text-[#F5B94C]">
+                            <AlertTriangle className="h-3 w-3" />
+                            0 verified · Unscored Practice until key added
+                          </span>
+                        ) : (
+                          <span className="inline-flex items-center gap-1 rounded-md border border-[#35C98A]/30 bg-[#35C98A]/10 px-2 py-0.5 font-mono-num text-[11px] font-medium text-[#35C98A]">
+                            <CheckCircle2 className="h-3 w-3" />
+                            {liveVerified}/{mt.questionCount} verified keys
+                          </span>
+                        )}
+                      </div>
+                      <p className="text-xs text-[#9299AA]">
+                        {mt.subtitle} · {mt.questionCount} Qs · {mt.durationMinutes} Min · {mt.maxMarks} MM · {mt.examDate}
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      disabled={mtQuestions.length === 0}
+                      onClick={() => launchMockPreset(mt)}
+                      className="flex items-center gap-2 rounded-lg bg-[#8B7CFF] px-4 py-2 text-xs font-semibold text-[#0B0D12] hover:bg-[#9D90FF] disabled:opacity-40 cursor-pointer shrink-0"
+                    >
+                      <Play className="h-3.5 w-3.5" />
+                      Launch Full {mt.questionCount}Q Mock Test
+                    </button>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-2.5">
+                    {mt.sections.map((sec) => (
+                      <button
+                        key={sec.subject}
+                        type="button"
+                        onClick={() => launchMockPreset(mt, sec.subject)}
+                        className="flex flex-col justify-between gap-2 rounded-lg border border-white/[0.08] bg-[#131722] p-3 text-left hover:border-[#42B8F5]/50 transition-colors cursor-pointer"
+                      >
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="text-xs font-semibold text-[#F4F5FA]">
+                            {sec.subject}
+                          </span>
+                          <span className="font-mono-num text-[11px] text-[#42B8F5]">
+                            Q{sec.questionStart}–{sec.questionEnd}
+                          </span>
+                        </div>
+                        <p className="text-[11px] text-[#9299AA] line-clamp-2">{sec.topics}</p>
+                        <span className="inline-flex items-center gap-1 text-[11px] font-medium text-[#8B7CFF]">
+                          <Play className="h-3 w-3" />
+                          Start {sec.questionCount}Q Section
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
       {/* Mode Selector */}
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+      <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5">
         {(
           [
             ['chapter', 'Chapter-wise'],
             ['dpp', 'DPP Test'],
             ['class_questions', 'Class Questions'],
+            ['mock_test', 'Mock Tests'],
             ['part_syllabus', 'Part Syllabus'],
             ['full_syllabus', 'Full Syllabus'],
             ['custom', 'Custom Test'],
@@ -210,73 +378,154 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
               <select
                 value={sourceFilter}
                 onChange={(e) => {
-                  const val = e.target.value as 'dpp' | 'class_question' | 'combined';
+                  const val = e.target.value as
+                    | 'dpp'
+                    | 'class_question'
+                    | 'mock_test'
+                    | 'combined';
                   setSourceFilter(val);
                   setSelectedDppId('');
-                  if (val === 'class_question') setAllowUnverifiedPractice(true);
+                  if (val === 'mock_test') {
+                    const mt = mockTests[0];
+                    setSelectedMockTestId(mt?.id ?? '');
+                    setSelectedSubjects([...ALL_SUBJECTS]);
+                    setAllowUnverifiedPractice(true);
+                    if (mt) {
+                      setQuestionCount(mt.questionCount);
+                      setDurationMinutes(mt.durationMinutes);
+                    }
+                  } else if (val === 'class_question') {
+                    setSelectedMockTestId('');
+                    setAllowUnverifiedPractice(true);
+                  } else {
+                    setSelectedMockTestId('');
+                  }
                 }}
                 className="w-full rounded-lg border border-white/[0.08] bg-[#0B0D12] px-3 py-2 text-sm text-[#F4F5FA] focus:border-[#8B7CFF] focus:outline-none"
               >
                 <option value="dpp">DPP Questions Only (Verified Keys)</option>
                 <option value="class_question">Class Questions Only</option>
+                <option value="mock_test">Mock Tests</option>
                 <option value="combined">Combined (Class Questions + DPPs)</option>
               </select>
             </div>
           </div>
 
-          {/* Chapter Multi-select */}
-          <div>
-            <div className="flex items-center justify-between mb-2">
-              <label className="text-xs font-medium text-[#9299AA]">
-                Select Chapters ({selectedChapterIds.length} selected)
-              </label>
-              <div className="flex gap-3 text-xs">
-                <button
-                  type="button"
-                  onClick={() => setSelectedChapterIds(chapters.map((c) => c.id))}
-                  className="text-[#42B8F5] hover:underline cursor-pointer"
+          {sourceFilter === 'mock_test' ? (
+            <div className="space-y-4">
+              <div>
+                <label className="block text-xs font-medium text-[#9299AA] mb-1.5">
+                  Select Mock Test Paper
+                </label>
+                <select
+                  value={selectedMockTestId}
+                  onChange={(e) => setSelectedMockTestId(e.target.value)}
+                  className="w-full rounded-lg border border-white/[0.08] bg-[#0B0D12] px-3 py-2 text-sm text-[#F4F5FA] focus:border-[#8B7CFF] focus:outline-none"
                 >
-                  Select All
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setSelectedChapterIds([])}
-                  className="text-[#9299AA] hover:text-[#F4F5FA] cursor-pointer"
-                >
-                  Clear
-                </button>
+                  {mockTests.map((mt) => (
+                    <option key={mt.id} value={mt.id}>
+                      {mt.title} ({mt.questionCount} Qs · {mt.durationMinutes} Min · {mt.code})
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <div className="flex items-center justify-between mb-2">
+                  <label className="text-xs font-medium text-[#9299AA]">
+                    Mock Test Sections ({selectedSubjects.length} selected)
+                  </label>
+                  <button
+                    type="button"
+                    onClick={() => setSelectedSubjects([...ALL_SUBJECTS])}
+                    className="text-xs text-[#42B8F5] hover:underline cursor-pointer"
+                  >
+                    All 4 Subjects
+                  </button>
+                </div>
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                  {ALL_SUBJECTS.map((sub) => {
+                    const checked = selectedSubjects.includes(sub);
+                    const secCount = questions.filter(
+                      (q) =>
+                        q.sourceKind === 'mock_test' &&
+                        (!selectedMockTestId || q.mockTestId === selectedMockTestId) &&
+                        q.subject === sub
+                    ).length;
+                    return (
+                      <button
+                        key={sub}
+                        type="button"
+                        onClick={() => toggleSubject(sub)}
+                        className={`flex items-center justify-between rounded-lg border px-3 py-2 text-xs font-medium transition-colors cursor-pointer ${
+                          checked
+                            ? 'border-[#8B7CFF]/50 bg-[#8B7CFF]/10 text-[#F4F5FA]'
+                            : 'border-white/[0.08] bg-[#0B0D12] text-[#9299AA] hover:text-[#F4F5FA]'
+                        }`}
+                      >
+                        <span>{sub}</span>
+                        <span className="font-mono-num text-[11px]">{secCount}</span>
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
             </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              {chapters.map((ch) => {
-                const checked = selectedChapterIds.includes(ch.id);
-                return (
+          ) : (
+            /* Chapter Multi-select */
+            <div>
+              <div className="flex items-center justify-between mb-2">
+                <label className="text-xs font-medium text-[#9299AA]">
+                  Select Chapters ({selectedChapterIds.length} selected)
+                </label>
+                <div className="flex gap-3 text-xs">
                   <button
-                    key={ch.id}
                     type="button"
-                    onClick={() => toggleChapter(ch.id)}
-                    className={`flex items-center justify-between rounded-lg border px-3 py-2 text-left text-xs transition-colors cursor-pointer ${
-                      checked
-                        ? 'border-[#8B7CFF]/50 bg-[#8B7CFF]/10 text-[#F4F5FA]'
-                        : 'border-white/[0.08] bg-[#0B0D12] text-[#9299AA] hover:text-[#F4F5FA]'
-                    }`}
+                    onClick={() => setSelectedChapterIds(chapters.map((c) => c.id))}
+                    className="text-[#42B8F5] hover:underline cursor-pointer"
                   >
-                    <span className="truncate font-medium">
-                      {ch.order}. {ch.title}
-                    </span>
-                    <span className="font-mono-num text-[11px] ml-2 shrink-0">
-                      {sourceFilter === 'class_question'
-                        ? ch.classQuestionCount
-                        : sourceFilter === 'dpp'
-                        ? ch.dppQuestionCount
-                        : ch.classQuestionCount + ch.dppQuestionCount}
-                    </span>
+                    Select All
                   </button>
-                );
-              })}
+                  <button
+                    type="button"
+                    onClick={() => setSelectedChapterIds([])}
+                    className="text-[#9299AA] hover:text-[#F4F5FA] cursor-pointer"
+                  >
+                    Clear
+                  </button>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {chapters.map((ch) => {
+                  const checked = selectedChapterIds.includes(ch.id);
+                  return (
+                    <button
+                      key={ch.id}
+                      type="button"
+                      onClick={() => toggleChapter(ch.id)}
+                      className={`flex items-center justify-between rounded-lg border px-3 py-2 text-left text-xs transition-colors cursor-pointer ${
+                        checked
+                          ? 'border-[#8B7CFF]/50 bg-[#8B7CFF]/10 text-[#F4F5FA]'
+                          : 'border-white/[0.08] bg-[#0B0D12] text-[#9299AA] hover:text-[#F4F5FA]'
+                      }`}
+                    >
+                      <span className="truncate font-medium">
+                        {ch.order}. {ch.title}
+                      </span>
+                      <span className="font-mono-num text-[11px] ml-2 shrink-0">
+                        {sourceFilter === 'class_question'
+                          ? ch.classQuestionCount
+                          : sourceFilter === 'dpp'
+                          ? ch.dppQuestionCount
+                          : ch.classQuestionCount + ch.dppQuestionCount}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
-          </div>
+          )}
 
           {/* Specific DPP selector when 1 chapter + DPP source */}
           {sourceFilter === 'dpp' && singleSelectedChapter && singleSelectedChapter.dpps.length > 0 && (
@@ -417,7 +666,7 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
               <div className="flex items-start gap-2 rounded-lg border border-[#F5B94C]/30 bg-[#F5B94C]/10 p-3 text-xs text-[#F5B94C]">
                 <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5" />
                 <span>
-                  No questions match your current filters. Try selecting DPP source or enabling Unscored Practice Mode for Class Questions.
+                  No questions match your current filters. Try enabling Unscored Practice Mode or adjusting your chapter/mock filters.
                 </span>
               </div>
             ) : (
@@ -446,3 +695,4 @@ export const CbtTestsPage: React.FC<CbtTestsPageProps> = ({
     </div>
   );
 };
+

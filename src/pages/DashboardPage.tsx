@@ -17,11 +17,14 @@ import {
   Calculator,
   MonitorCheck,
   AlertCircle,
+  FileText,
+  Play,
 } from 'lucide-react';
 import type {
   CalcRound,
   ChapterMeta,
   ChapterRevisionEntry,
+  MockTestMeta,
   NavPage,
   PracticeActivityLog,
   QuestionRecord,
@@ -32,6 +35,7 @@ import type {
 
 interface DashboardPageProps {
   chapters: ChapterMeta[];
+  mockTests: MockTestMeta[];
   questions: QuestionRecord[];
   testAttempts: TestAttempt[];
   calcRounds: CalcRound[];
@@ -41,12 +45,15 @@ interface DashboardPageProps {
   onNavigate: (page: NavPage) => void;
   onContinuePractice: () => void;
   onQuickStartChapter: (chapterId: string, source: 'class_question' | 'dpp' | 'all') => void;
+  onLaunchMockTest: (mockTestId: string, subject?: SubjectName) => void;
+  onPracticeMock: (mockTestId: string, subject?: SubjectName) => void;
 }
 
 const TARGET_EXAM_TS = new Date('2027-05-02T14:00:00+05:30').getTime();
 
 export const DashboardPage: React.FC<DashboardPageProps> = ({
   chapters,
+  mockTests,
   questions,
   testAttempts,
   calcRounds,
@@ -56,6 +63,8 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
   onNavigate,
   onContinuePractice,
   onQuickStartChapter,
+  onLaunchMockTest,
+  onPracticeMock,
 }) => {
   const [nowTs, setNowTs] = useState(() => Date.now());
 
@@ -215,7 +224,12 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
                 NEET UG 2027 Preparation Hub
               </h2>
               <p className="mt-1.5 text-sm text-[#9299AA] max-w-xl">
-                {questions.length.toLocaleString()} original PDF questions integrated across {chapters.length} Physical Chemistry chapters · {stats.verifiedCount.toLocaleString()} verified keys · {stats.unverifiedCount.toLocaleString()} unverified class slides.
+                {questions.length.toLocaleString()} original PDF questions integrated across {chapters.length} Physical Chemistry chapters
+                {mockTests.length > 0
+                  ? ` & ${mockTests.length} full-length mock test (${mockTests.reduce((s, m) => s + m.questionCount, 0)} Qs)`
+                  : ''}
+                {' · '}
+                {stats.verifiedCount.toLocaleString()} verified keys · {stats.unverifiedCount.toLocaleString()} unverified.
               </p>
             </div>
 
@@ -386,7 +400,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
                 </h4>
                 <p className="mt-1 text-xs text-[#9299AA]">
                   {hasContent
-                    ? `${s.chapterCount} chapters · ${s.totalQuestions.toLocaleString()} questions · ${s.attempted} solved`
+                    ? `${s.chapterCount > 0 ? `${s.chapterCount} chapters · ` : 'Mock section · '}${s.totalQuestions.toLocaleString()} questions · ${s.attempted} solved`
                     : s.subject === 'Physics'
                     ? '0 imported PDFs · Numerical lab active'
                     : '0 imported PDFs · Ready for future chapters'}
@@ -396,6 +410,85 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
           })}
         </div>
       </section>
+
+      {/* Integrated Full-Length Mock Tests */}
+      {mockTests.length > 0 && (
+        <section className="space-y-4">
+          <div className="flex items-center justify-between">
+            <h3 className="font-display text-lg font-semibold text-[#F4F5FA]">
+              Integrated Mock Tests
+            </h3>
+            <button
+              type="button"
+              onClick={() => onNavigate('cbt-tests')}
+              className="text-xs font-medium text-[#42B8F5] hover:underline cursor-pointer"
+            >
+              Open CBT Engine
+            </button>
+          </div>
+
+          <div className="space-y-3">
+            {mockTests.map((mt) => {
+              const liveVerified = questions.filter(
+                (q) =>
+                  q.sourceKind === 'mock_test' &&
+                  q.mockTestId === mt.id &&
+                  q.verificationStatus === 'VERIFIED'
+              ).length;
+              return (
+                <div
+                  key={mt.id}
+                  className="rounded-xl border border-[#8B7CFF]/30 bg-[#131722] p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4"
+                >
+                  <div className="space-y-1.5 min-w-0">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <FileText className="h-4 w-4 text-[#8B7CFF]" />
+                      <h4 className="font-display text-base font-semibold text-[#F4F5FA]">
+                        {mt.title}
+                      </h4>
+                      <span className="rounded-md border border-white/[0.1] bg-[#191F2D] px-2 py-0.5 font-mono-num text-[11px] text-[#42B8F5]">
+                        {mt.code}
+                      </span>
+                      <span
+                        className={`text-[11px] font-medium ${
+                          liveVerified > 0 ? 'text-[#35C98A]' : 'text-[#F5B94C]'
+                        }`}
+                      >
+                        {liveVerified > 0
+                          ? `${liveVerified}/${mt.questionCount} verified keys`
+                          : '0 verified (Unscored Practice)'}
+                      </span>
+                    </div>
+                    <p className="text-xs text-[#9299AA]">
+                      {mt.questionCount} Qs · {mt.durationMinutes} Min · {mt.maxMarks} MM ·{' '}
+                      {mt.sections.map((s) => `${s.subject} (${s.questionCount})`).join(' · ')}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2 shrink-0">
+                    <button
+                      type="button"
+                      onClick={() => onLaunchMockTest(mt.id)}
+                      className="flex items-center gap-1.5 rounded-lg bg-[#8B7CFF] px-4 py-2 text-xs font-semibold text-[#0B0D12] hover:bg-[#9D90FF] cursor-pointer"
+                    >
+                      <MonitorCheck className="h-3.5 w-3.5" />
+                      Start {mt.questionCount}Q Mock CBT
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => onPracticeMock(mt.id)}
+                      className="flex items-center gap-1.5 rounded-lg border border-white/[0.08] bg-[#191F2D] px-4 py-2 text-xs font-medium text-[#F4F5FA] hover:bg-[#232B3E] cursor-pointer"
+                    >
+                      <Play className="h-3.5 w-3.5 text-[#42B8F5]" />
+                      Practice Questions
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {/* Performance Progression + Recent Test Results */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-6">

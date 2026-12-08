@@ -12,8 +12,10 @@ import {
 } from 'lucide-react';
 import type {
   ChapterMeta,
+  MockTestMeta,
   OptionLetter,
   QuestionRecord,
+  SubjectName,
 } from '../types/domain';
 import { QuestionImageViewer } from '../components/QuestionImageViewer';
 import { ManualVerifyModal, type ManualVerifyPayload } from '../components/ManualVerifyModal';
@@ -25,8 +27,10 @@ import {
 
 export interface PracticeFilterState {
   chapterId: string;
-  sourceKind: 'class_question' | 'dpp' | 'all';
+  sourceKind: 'class_question' | 'dpp' | 'mock_test' | 'all';
   dppId?: string | null;
+  mockTestId?: string | null;
+  subjectFilter?: SubjectName | null;
   onlyIncorrect?: boolean;
   onlyBookmarked?: boolean;
   initialQuestionId?: string;
@@ -34,6 +38,7 @@ export interface PracticeFilterState {
 
 interface PracticePageProps {
   chapters: ChapterMeta[];
+  mockTests: MockTestMeta[];
   questions: QuestionRecord[];
   filter: PracticeFilterState;
   onChangeFilter: (next: PracticeFilterState) => void;
@@ -45,6 +50,7 @@ interface PracticePageProps {
 
 export const PracticePage: React.FC<PracticePageProps> = ({
   chapters,
+  mockTests,
   questions,
   filter,
   onChangeFilter,
@@ -67,9 +73,15 @@ export const PracticePage: React.FC<PracticePageProps> = ({
 
   const pool = useMemo(() => {
     return questions.filter((q) => {
-      if (filter.chapterId && q.chapterId !== filter.chapterId) return false;
-      if (filter.sourceKind !== 'all' && q.sourceKind !== filter.sourceKind) return false;
-      if (filter.dppId && q.dppId !== filter.dppId) return false;
+      if (filter.sourceKind === 'mock_test') {
+        if (q.sourceKind !== 'mock_test') return false;
+        if (filter.mockTestId && q.mockTestId !== filter.mockTestId) return false;
+        if (filter.subjectFilter && q.subject !== filter.subjectFilter) return false;
+      } else {
+        if (filter.chapterId && q.chapterId !== filter.chapterId) return false;
+        if (filter.sourceKind !== 'all' && q.sourceKind !== filter.sourceKind) return false;
+        if (filter.dppId && q.dppId !== filter.dppId) return false;
+      }
       if (filter.onlyIncorrect && q.lastResult !== 'incorrect') return false;
       if (filter.onlyBookmarked && !q.bookmarked) return false;
       return true;
@@ -136,42 +148,95 @@ export const PracticePage: React.FC<PracticePageProps> = ({
       {/* Practice Scope Controls */}
       <div className="rounded-xl border border-white/[0.08] bg-[#131722] p-4 flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-3">
-          <select
-            value={filter.chapterId}
-            onChange={(e) =>
-              onChangeFilter({
-                chapterId: e.target.value,
-                sourceKind: filter.sourceKind,
-                dppId: null,
-              })
-            }
-            className="rounded-lg border border-white/[0.08] bg-[#0B0D12] px-3 py-2 text-xs sm:text-sm text-[#F4F5FA] focus:border-[#8B7CFF] focus:outline-none"
-          >
-            {chapters.map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.order}. {c.title}
-              </option>
-            ))}
-          </select>
+          {filter.sourceKind === 'mock_test' ? (
+            <>
+              <select
+                value={filter.mockTestId ?? mockTests[0]?.id ?? ''}
+                onChange={(e) =>
+                  onChangeFilter({
+                    chapterId: '',
+                    sourceKind: 'mock_test',
+                    mockTestId: e.target.value || null,
+                    subjectFilter: filter.subjectFilter ?? null,
+                  })
+                }
+                className="rounded-lg border border-white/[0.08] bg-[#0B0D12] px-3 py-2 text-xs sm:text-sm text-[#F4F5FA] focus:border-[#8B7CFF] focus:outline-none"
+              >
+                {mockTests.map((mt) => (
+                  <option key={mt.id} value={mt.id}>
+                    {mt.title} ({mt.questionCount} Qs)
+                  </option>
+                ))}
+              </select>
 
-          <div className="inline-flex rounded-lg bg-[#0B0D12] border border-white/[0.08] p-0.5">
+              <select
+                value={filter.subjectFilter ?? ''}
+                onChange={(e) =>
+                  onChangeFilter({
+                    ...filter,
+                    subjectFilter: (e.target.value || null) as SubjectName | null,
+                  })
+                }
+                className="rounded-lg border border-white/[0.08] bg-[#0B0D12] px-3 py-2 text-xs text-[#F4F5FA] focus:border-[#8B7CFF] focus:outline-none"
+              >
+                <option value="">All Sections (180 Qs)</option>
+                <option value="Physics">Physics (Q1–45)</option>
+                <option value="Chemistry">Chemistry (Q46–90)</option>
+                <option value="Botany">Botany (Q91–135)</option>
+                <option value="Zoology">Zoology (Q136–180)</option>
+              </select>
+            </>
+          ) : (
+            <select
+              value={filter.chapterId}
+              onChange={(e) =>
+                onChangeFilter({
+                  chapterId: e.target.value,
+                  sourceKind: filter.sourceKind,
+                  dppId: null,
+                })
+              }
+              className="rounded-lg border border-white/[0.08] bg-[#0B0D12] px-3 py-2 text-xs sm:text-sm text-[#F4F5FA] focus:border-[#8B7CFF] focus:outline-none"
+            >
+              {chapters.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.order}. {c.title}
+                </option>
+              ))}
+            </select>
+          )}
+
+          <div className="inline-flex flex-wrap rounded-lg bg-[#0B0D12] border border-white/[0.08] p-0.5">
             {(
               [
                 ['dpp', 'DPP'],
                 ['class_question', 'Class Questions'],
+                ['mock_test', 'Mock Tests'],
                 ['all', 'Combined'],
               ] as const
             ).map(([k, label]) => (
               <button
                 key={k}
                 type="button"
-                onClick={() =>
-                  onChangeFilter({
-                    chapterId: filter.chapterId,
-                    sourceKind: k,
-                    dppId: null,
-                  })
-                }
+                onClick={() => {
+                  if (k === 'mock_test') {
+                    onChangeFilter({
+                      chapterId: '',
+                      sourceKind: 'mock_test',
+                      dppId: null,
+                      mockTestId: filter.mockTestId ?? mockTests[0]?.id ?? null,
+                      subjectFilter: filter.subjectFilter ?? null,
+                    });
+                  } else {
+                    onChangeFilter({
+                      chapterId: filter.chapterId || chapters[0]?.id || '',
+                      sourceKind: k,
+                      dppId: null,
+                      mockTestId: null,
+                      subjectFilter: null,
+                    });
+                  }
+                }}
                 className={`rounded-md px-3 py-1.5 text-xs font-medium transition-colors cursor-pointer ${
                   filter.sourceKind === k
                     ? 'bg-[#8B7CFF] text-[#0B0D12] font-semibold'
@@ -211,7 +276,7 @@ export const PracticePage: React.FC<PracticePageProps> = ({
 
       {!currentQuestion ? (
         <div className="rounded-xl border border-dashed border-white/[0.1] bg-[#131722] p-12 text-center text-sm text-[#9299AA]">
-          No questions available for the selected filter. Choose another DPP or chapter above.
+          No questions available for the selected filter. Choose another DPP, chapter, or mock test section above.
         </div>
       ) : (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
@@ -233,6 +298,8 @@ export const PracticePage: React.FC<PracticePageProps> = ({
                   >
                     {currentQuestion.sourceKind === 'class_question'
                       ? 'Class Questions'
+                      : currentQuestion.sourceKind === 'mock_test'
+                      ? currentQuestion.mockTestTitle ?? 'Mock Test'
                       : currentQuestion.dppTitle}
                   </span>
                   <span aria-hidden="true">·</span>

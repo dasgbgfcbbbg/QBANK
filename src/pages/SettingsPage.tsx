@@ -22,7 +22,7 @@ import {
 } from '../db/indexedDb';
 import { useOnlineStatus } from '../hooks/useOnlineStatus';
 import { usePWAInstall } from '../hooks/usePWAInstall';
-import { precacheAllImagePacks } from '../utils/imagePackLoader';
+import { getImageManifest, precacheAllImagePacks } from '../utils/imagePackLoader';
 
 interface SettingsPageProps {
   preferences: UserPreferences;
@@ -103,10 +103,11 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
   };
 
   const handlePrecacheImages = async () => {
-    setCachingProgress({ running: true, done: 0, total: 18 });
     setErrorMsg(null);
     setStatusMsg(null);
     try {
+      const manifest = await getImageManifest();
+      setCachingProgress({ running: true, done: 0, total: manifest.packs.length });
       const { totalPacks, totalImages } = await precacheAllImagePacks((done, total) => {
         setCachingProgress({ running: true, done, total });
       });
@@ -395,6 +396,12 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({
             <div className="rounded-lg bg-[#0B0D12] p-3 border border-white/[0.06]">
               <span className="text-[#9299AA] block">DPP Questions</span>
               <span className="text-sm font-bold text-[#42B8F5]">{extractionReport.dppQuestionCount}</span>
+            </div>
+            <div className="rounded-lg bg-[#0B0D12] p-3 border border-white/[0.06]">
+              <span className="text-[#9299AA] block">Mock Questions</span>
+              <span className="text-sm font-bold text-[#8B7CFF]">
+                {extractionReport.mockQuestionCount ?? 0}
+              </span>
             </div>
             <div className="rounded-lg bg-[#0B0D12] p-3 border border-white/[0.06]">
               <span className="text-[#9299AA] block">Images Extracted</span>

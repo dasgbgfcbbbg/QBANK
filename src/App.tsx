@@ -32,9 +32,11 @@ import type {
   ChapterMeta,
   ChapterRevisionEntry,
   ExtractionReport,
+  MockTestMeta,
   NavPage,
   PracticeActivityLog,
   QuestionRecord,
+  SubjectName,
   TestAttempt,
   TestConfig,
   UserPreferences,
@@ -53,6 +55,7 @@ export default function App() {
   const [preferences, setPreferences] = useState<UserPreferences>(() => loadPreferences());
 
   const [chapters, setChapters] = useState<ChapterMeta[]>([]);
+  const [mockTests, setMockTests] = useState<MockTestMeta[]>([]);
   const [questions, setQuestions] = useState<QuestionRecord[]>([]);
   const [extractionReport, setExtractionReport] = useState<ExtractionReport | null>(null);
   const [testAttempts, setTestAttempts] = useState<TestAttempt[]>([]);
@@ -90,17 +93,20 @@ export default function App() {
     let cancelled = false;
     async function bootstrap() {
       try {
-        const [chaptersMod, questionsMod, reportMod] = await Promise.all([
+        const [chaptersMod, mockTestsMod, questionsMod, reportMod] = await Promise.all([
           import('./data/chapters.json'),
+          import('./data/mockTests.json'),
           import('./data/questions.json'),
           import('./data/extractionReport.json'),
         ]);
         const bundledChapters = (chaptersMod.default ?? chaptersMod) as ChapterMeta[];
+        const bundledMockTests = (mockTestsMod.default ?? mockTestsMod) as MockTestMeta[];
         const bundledQuestions = (questionsMod.default ?? questionsMod) as QuestionRecord[];
         const bundledReport = (reportMod.default ?? reportMod) as ExtractionReport;
 
         await ensureSeededDatabase(bundledChapters, bundledQuestions);
         if (cancelled) return;
+        setMockTests(bundledMockTests);
         setExtractionReport(bundledReport);
         await reloadWorkspace();
       } catch (err) {
@@ -158,9 +164,12 @@ export default function App() {
       const nextUnattempted =
         sameScope.find((q) => !q.lastAttemptedAt) ?? recentAttempted;
       setPracticeFilter({
-        chapterId: recentAttempted.chapterId,
+        chapterId: recentAttempted.sourceKind === 'mock_test' ? '' : recentAttempted.chapterId,
         sourceKind: recentAttempted.sourceKind,
         dppId: recentAttempted.dppId ?? undefined,
+        mockTestId: recentAttempted.mockTestId ?? undefined,
+        subjectFilter:
+          recentAttempted.sourceKind === 'mock_test' ? recentAttempted.subject : undefined,
         initialQuestionId: nextUnattempted.id,
       });
     } else {
@@ -192,7 +201,7 @@ export default function App() {
   const handleStartPracticeFromSubject = useCallback(
     (filter: {
       chapterId: string;
-      sourceKind?: 'class_question' | 'dpp' | 'all';
+      sourceKind?: 'class_question' | 'dpp' | 'mock_test' | 'all';
       dppId?: string | null;
       onlyIncorrect?: boolean;
       onlyBookmarked?: boolean;
@@ -207,6 +216,62 @@ export default function App() {
       setActivePage('practice');
     },
     []
+  );
+
+  const handleStartMockPractice = useCallback(
+    (
+      mockTestId: string,
+      subject?: SubjectName,
+      extra?: { onlyIncorrect?: boolean; onlyBookmarked?: boolean }
+    ) => {
+      setPracticeFilter({
+        chapterId: '',
+        sourceKind: 'mock_test',
+        mockTestId,
+        subjectFilter: subject ?? null,
+        onlyIncorrect: extra?.onlyIncorrect,
+        onlyBookmarked: extra?.onlyBookmarked,
+      });
+      setActivePage('practice');
+    },
+    []
+  );
+
+  const handleLaunchMockTest = useCallback(
+    (mockTestId: string, subject?: SubjectName) => {
+      const mt = mockTests.find((m) => m.id === mockTestId);
+      const pool = questions
+        .filter(
+          (q) =>
+            q.sourceKind === 'mock_test' &&
+            q.mockTestId === mockTestId &&
+            (!subject || q.subject === subject)
+        )
+        .sort((a, b) => a.orderIndex - b.orderIndex);
+      if (pool.length === 0) {
+        setActivePage('cbt-tests');
+        return;
+      }
+      const durationMinutes =
+        mt && subject
+          ? Math.max(15, Math.round((mt.durationMinutes * pool.length) / Math.max(1, mt.questionCount)))
+          : mt?.durationMinutes ?? Math.max(15, pool.length);
+      const config: TestConfig = {
+        id: `cfg_mock_${Date.now()}`,
+        title: mt ? (subject ? `${mt.title} — ${subject}` : mt.title) : 'Mock Test',
+        mode: 'mock_test',
+        subjects: subject ? [subject] : mt?.sections.map((s) => s.subject) ?? ['Physics', 'Chemistry', 'Botany', 'Zoology'],
+        chapterIds: [],
+        sourceFilter: 'mock_test',
+        mockTestId,
+        questionCount: pool.length,
+        durationMinutes,
+        markingScheme: preferences.defaultMarkingScheme,
+        allowUnverifiedPractice: true,
+      };
+      setActiveExam({ config, questions: pool });
+    },
+    [mockTests, preferences.defaultMarkingScheme, questions]
   );
 
   const handleStartChapterTest = useCallback(
@@ -261,6 +326,8 @@ export default function App() {
         detail: `${
           question.sourceKind === 'class_question'
             ? 'Class Question'
+            : question.sourceKind === 'mock_test'
+            ? question.mockTestTitle ?? 'Mock Test'
             : question.dppTitle ?? 'DPP'
         } answered ${result === 'correct' ? 'correctly' : 'incorrectly'}`,
         subject: question.subject,
@@ -463,11 +530,18 @@ export default function App() {
   const handleOpenInPractice = useCallback(
     (
       questionId: string,
-      listFilter: { chapterId: string; sourceKind: 'class_question' | 'dpp' | 'all' }
+      listFilter: {
+        chapterId: string;
+        sourceKind: QuestionRecord['sourceKind'] | 'all';
+        mockTestId?: string | null;
+        subjectFilter?: SubjectName | null;
+      }
     ) => {
       setPracticeFilter({
-        chapterId: listFilter.chapterId,
+        chapterId: listFilter.sourceKind === 'mock_test' ? '' : listFilter.chapterId,
         sourceKind: listFilter.sourceKind,
+        mockTestId: listFilter.mockTestId ?? null,
+        subjectFilter: listFilter.subjectFilter ?? null,
         initialQuestionId: questionId,
       });
       setActivePage('practice');
@@ -527,6 +601,7 @@ export default function App() {
           {activePage === 'dashboard' && (
             <DashboardPage
               chapters={chapters}
+              mockTests={mockTests}
               questions={questions}
               testAttempts={testAttempts}
               calcRounds={calcRounds}
@@ -536,6 +611,8 @@ export default function App() {
               onNavigate={handleNavigate}
               onContinuePractice={handleContinuePractice}
               onQuickStartChapter={handleQuickStartChapter}
+              onLaunchMockTest={handleLaunchMockTest}
+              onPracticeMock={handleStartMockPractice}
             />
           )}
 
@@ -543,9 +620,12 @@ export default function App() {
             <SubjectHubPage
               subject="Physics"
               chapters={chapters}
+              mockTests={mockTests}
               questions={questions}
               onStartPractice={handleStartPracticeFromSubject}
               onStartChapterTest={handleStartChapterTest}
+              onStartMockPractice={handleStartMockPractice}
+              onStartMockSectionTest={handleLaunchMockTest}
               onNavigate={handleNavigate}
             />
           )}
@@ -554,9 +634,12 @@ export default function App() {
             <SubjectHubPage
               subject="Chemistry"
               chapters={chapters}
+              mockTests={mockTests}
               questions={questions}
               onStartPractice={handleStartPracticeFromSubject}
               onStartChapterTest={handleStartChapterTest}
+              onStartMockPractice={handleStartMockPractice}
+              onStartMockSectionTest={handleLaunchMockTest}
               onNavigate={handleNavigate}
             />
           )}
@@ -565,9 +648,12 @@ export default function App() {
             <SubjectHubPage
               subject="Botany"
               chapters={chapters}
+              mockTests={mockTests}
               questions={questions}
               onStartPractice={handleStartPracticeFromSubject}
               onStartChapterTest={handleStartChapterTest}
+              onStartMockPractice={handleStartMockPractice}
+              onStartMockSectionTest={handleLaunchMockTest}
               onNavigate={handleNavigate}
             />
           )}
@@ -576,9 +662,12 @@ export default function App() {
             <SubjectHubPage
               subject="Zoology"
               chapters={chapters}
+              mockTests={mockTests}
               questions={questions}
               onStartPractice={handleStartPracticeFromSubject}
               onStartChapterTest={handleStartChapterTest}
+              onStartMockPractice={handleStartMockPractice}
+              onStartMockSectionTest={handleLaunchMockTest}
               onNavigate={handleNavigate}
             />
           )}
@@ -586,6 +675,7 @@ export default function App() {
           {activePage === 'practice' && (
             <PracticePage
               chapters={chapters}
+              mockTests={mockTests}
               questions={questions}
               filter={practiceFilter}
               onChangeFilter={setPracticeFilter}
@@ -599,6 +689,7 @@ export default function App() {
           {activePage === 'cbt-tests' && (
             <CbtTestsPage
               chapters={chapters}
+              mockTests={mockTests}
               questions={questions}
               defaultMarkingScheme={preferences.defaultMarkingScheme}
               onLaunchTest={(config, selectedQuestions) =>
